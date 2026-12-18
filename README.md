@@ -16,8 +16,9 @@
    - 下载：https://github.com/gohugoio/hugo/releases/tag/v0.97.3
    - Windows 选 `hugo_extended_0.97.3_Windows-64bit.zip`，解压后把 `hugo.exe` 所在目录加入 `PATH`
    - 检查：`hugo version` 应输出 `hugo v0.97.3-... extended`
-2. **Go**（任意较新版本）：主题以 Hugo Module 形式引用（见 `go.mod`），首次编译时 Hugo 会调用 Go 自动下载主题，需要能访问 GitHub。
-3. **Git**
+2. **Git**
+
+主题 Wowchemy v5 已放在仓库的 `_vendor/` 目录中（`hugo mod vendor` 生成），编译时直接使用，不需要安装 Go，也不需要联网下载主题。
 
 ### 本地预览
 

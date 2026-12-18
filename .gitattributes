@@ -7,3 +7,6 @@
 *.jpg binary
 *.jpeg binary
 *.pdf binary
+*.woff2 binary
+*.woff binary
+*.ttf binary

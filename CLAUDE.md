@@ -5,7 +5,7 @@
 ## 技术栈
 
 - **Hugo extended 0.97.3**（CI 固定此版本；本机 PATH 中目前没有 `hugo`，需要时自行下载 `hugo_extended_0.97.3_Windows-64bit`）。不要随意升级 Hugo，Wowchemy v5 模块对新版 Hugo 不兼容。
-- 主题：Wowchemy v5 Hugo 模块（`go.mod` 锁定 `wowchemy-hugo-modules/wowchemy/v5 v5.0.0-20220423180919-...`），通过 Hugo Modules 拉取，所以构建需要 Go 和网络。
+- 主题：Wowchemy v5 Hugo 模块（`go.mod` 锁定 `wowchemy-hugo-modules/wowchemy/v5 v5.0.0-20220423180919-...`），已用 `hugo mod vendor` 放进仓库的 `_vendor/`，构建时直接用它，不需要 Go 和网络。不要手改 `_vendor/` 里的文件，要改主题模板就在根目录 `layouts/` 下放同名文件覆盖（如 `layouts/partials/pagination.html`）；重新运行 `hugo mod vendor` 会覆盖整个 `_vendor/`。
 - 部署：GitHub Pages（仓库 `geovbox/geovbox.com`），自定义域名见 `static/CNAME`。
 
 ## 构建与预览
