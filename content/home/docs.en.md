@@ -55,16 +55,16 @@ subtitle = ""
 #### <i class="fab fa-html5"></i> Read online
 
 - [Latest version](https://doc.geovbox.com/latest/)
-- [v2.x](https://doc.geovbox.com/2.x)
-- [v1.4 Update stopped](http://doc.geovbox.com/1.4)
+- [v2.2](https://doc.geovbox.com/2.2/)
+- [v1.4 Update stopped](https://doc.geovbox.com/1.4/)
 
 {{%/ col %}}
 {{% col "col-md-5" %}}
 
 #### <i class="far fa-file-pdf"></i> PDF Download
 
-- [Latest version](https://doc.geovbox.com/2.x/ZDEM_docs.pdf)
-- [v2.x](https://doc.geovbox.com/2.x/ZDEM_docs.pdf)
+- [Latest version](https://doc.geovbox.com/latest/zdem_doc.pdf)
+- [v2.2](https://doc.geovbox.com/2.2/zdem_doc.pdf)
 - [v1.4 Update stopped](https://doc.geovbox.com/1.4/vbox_doc.pdf)
 
 {{%/ col %}}

@@ -13,7 +13,7 @@ tags:
 authors:
     - 郑津杭
 images:
-    - Figure 16.png
+    - Figure16.jpg
 slug: "20261109-tectonics-inherited-fault-dip"
 description: "结合西湖凹陷嘉兴—宁波地震解释与五组伸展—反转离散元实验，揭示先存断层倾角如何控制原断层逆向再活动、褶皱放大与新生逆冲断层之间的短缩分配，并建立天然构造与数值模型的定量对应。"
 ---
@@ -146,11 +146,8 @@ Figure 14将四组先存断层F1的位移历史放在一起，直接显示反转
 
 嘉兴段的褶皱起伏较高而特征宽度较小，宁波段的褶皱起伏较低但更宽。60°模型同样表现出比45°模型更集中的褶皱几何，并伴随部分再活动及新生逆断层；45°模型则表现为更高效的原断层累计位移反转和较宽缓的褶皱。**断层倾角、褶皱集中程度和再活动方式的共同对应，使模型—天然对比不再局限于“形似”，而具有一致的几何与运动学依据。**
 
-{{< figure src="quantitative_summary.jpg" title="" width="850px" >}}
-<h5>数据摘要图（本介绍稿依据原文数值新绘，非原论文图版）。天然T16界面与选定模型边界的起伏／半起伏全宽比。柱高采用主文第5.2节报告值；实色柱表示天然剖面，斜线柱表示模型。该图补充展示相对褶皱集中程度，不替代原文Figure 16的地震—模型对应。</h5>
-
 {{< figure src="Figure16.jpg" title="" width="1000px" >}}
-<h5>Figure 16. 局部深度转换后的天然地震解释与二维DEM结果对比。（a）嘉兴段局部解释；（b）60°模型短缩终态；（c）宁波段局部解释；（d）45°模型短缩终态。嘉兴段较陡的先存断层与紧闭、高起伏反转背斜及新生逆断层相伴，宁波段较缓的先存断层则与宽缓背斜及较连续的原断层再活动相伴。该图是全文天然证据与力学机制的综合对照，建议作为网页封面和核心展示图。</h5>
+<h5>Figure 16. 局部深度转换后的天然地震解释与二维DEM结果对比。（a）嘉兴段局部解释；（b）60°模型短缩终态；（c）宁波段局部解释；（d）45°模型短缩终态。嘉兴段较陡的先存断层与紧闭、高起伏反转背斜及新生逆断层相伴，宁波段较缓的先存断层则与宽缓背斜及较连续的原断层再活动相伴。该图是全文天然证据与力学机制的综合对照。</h5>
 
 *Figure 16. Comparison of locally depth-converted seismic interpretations and two-dimensional DEM results. (a) Jiaxing interpretation from the local window in Figure 7a. (b) Final shortening-stage configuration of the 60° model. (c) Ningbo interpretation from the local window in Figure 7b. (d) Final shortening-stage configuration of the 45° model.*
 
