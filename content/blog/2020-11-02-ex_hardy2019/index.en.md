@@ -22,9 +22,9 @@ slug: 20201102
 
 **The example is referenced from (Hardy, 2019)**
 
-Extensional fault-propagation folds are an important type of fold in extensional environments, caused by the activation of buried normal faults propagating upward, resulting in the bending of overlying strata [(Qi Peng et al., 2009)](chrome-extension://ebldafnijcbblaaabcehdamipojmicmg/index.html#refer-qi2009). [(Hardy, 2019)](chrome-extension://ebldafnijcbblaaabcehdamipojmicmg/index.html#refer-hardy2019) simulated the evolutionary process of extensional fault-propagation folds via discrete element modeling.
+Extensional fault-propagation folds are an important type of fold in extensional environments, caused by the activation of buried normal faults propagating upward, resulting in the bending of overlying strata [(Qi Peng et al., 2009)](#refer-qi2009). [(Hardy, 2019)](#refer-hardy2019) simulated the evolutionary process of extensional fault-propagation folds via discrete element modeling.
 
-Here, a discrete element numerical simulation [(script source code)](chrome-extension://ebldafnijcbblaaabcehdamipojmicmg/index.html#refer-code-1) reproduces the evolutionary process of extensional, growth, and fault-propagation folds. 
+Here, a discrete element numerical simulation [(script source code)](#refer-code-1) reproduces the evolutionary process of extensional, growth, and fault-propagation folds.
 
 
 <h5> </h5>

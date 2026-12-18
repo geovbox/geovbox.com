@@ -54,27 +54,27 @@ subtitle = ""
 {{% row %}}
 
 - [Hongwei Yin](http://es.nju.edu.cn/yhw/list.htm), Professor, **Nanjing University**
-	- Members：  [Wenqiao Xu](/about/xuwenqiao/),   Gengxing Yang
-	- Graduated：[Zhenyun Wu](/about/wuzhenyun/), Chuan Lin, Chuang Wu, Jiaxing Zhang, Yanjie Feng, [Changsheng Li](/about/lichangsheng/), Wei Wang, Huajing Wei
+	- Members: [Wenqiao Xu](/about/xuwenqiao/),   Gengxing Yang
+	- Graduated: [Zhenyun Wu](/about/wuzhenyun/), Chuan Lin, Chuang Wu, Jiaxing Zhang, Yanjie Feng, [Changsheng Li](/en/about/lichangsheng/), Wei Wang, Huajing Wei
 - [Hengmao Tong](http://www.cup.edu.cn/geosci/szdw/jiaoshou/50739.htm), Professor, **China University of Petroleum, Beijing**
-	- Members：Kunze Xiao
+	- Members: Kunze Xiao
 - [Zhenyun Wu](/about/wuzhenyun/), Associate Professor, **East China University of Technology**
-- [Maomao Wang](http://hyxy.hhu.edu.cn/2016/0622/c8640a104824/page.htm), Associate Professor, **Hohai University**
+- [Maomao Wang](http://hyxy.hhu.edu.cn/2016/0622/c8640a104824/page.htm), Professor, **Hohai University**
 - [Hanlin Chen](https://person.zju.edu.cn/hlchentectonic), Professor, **Zhejiang University**
 - **Shuwei Guan**, Senior Engineer, **Research Institute of Petroleum Exploration & Development**
 - [Guangrong Li](https://dkxy.ecut.edu.cn/92/3d/c259a37437/page.htm), Associate Professor, **East China University of Technology**
-- [Yangwen Pei](http://geori.upc.edu.cn/2019/0505/c10381a204727/page.htm), Associate Professor, **China University of Petroleum (East China)**
+- [Yangwen Pei](http://geori.upc.edu.cn/2019/0505/c10381a204727/page.htm), Professor, **China University of Petroleum (East China)**
 - [Dengfa He](https://www1.cugb.edu.cn/profAbout.action?zgh=2006012028), Professor,  **China University of Geosciences Beijing**
-- [Feiyu Zhao](https://sgmt.ecut.edu.cn/6e/b1/c3800a93873/page.htm), PhD, **East China University of Technology**
+- [Feiyu Zhao](https://sgmt.ecut.edu.cn/8c/d6/c7750a101590/page.htm), Associate Professor, **East China University of Technology**
 - Fangle Shen,  **Hebei GEO University**
 - [Shichao Li](https://teachers.jlu.edu.cn/Li/zh_CN/index.htm), Professor,  **Jilin University**
-- [Keji Yang](https://zyxy.hgu.edu.cn/szdw/dzx.htm), PhD,  **Hebei GEO University**
+- [Keji Yang](https://dqkxxy.hgu.edu.cn/info/1053/1165.htm), Associate Professor, **Hebei GEO University**
 - [Weiwei Zhou](https://gzy.kmust.edu.cn/info/1072/1672.htm),  PhD,  **Kunming University of Science and Technology**
-- Yanqi Wang, PhD,  **Engineer  Research Institute of Petroleum Exploration & Development**
-- Xin Yang  **Chengdu University of Technology**
-- [Zhenle Chen](http://edu.cags.ac.cn/teachercontent.php?iid=514),  Researcher, **Institute of Geomechanics, Chinese Academy of Geological Sciences**
+- Yanqi Wang, PhD, **Research Institute of Petroleum Exploration & Development**
+- Xin Yang, **Chengdu University of Technology**
+- [Zhenle Chen](https://www.igm.cgs.gov.cn/rcdw_new/yjxl/yjy/201811/t20181106_470827.html), Research Professor, **Institute of Geomechanics, Chinese Academy of Geological Sciences**
 - [Yangli Yu](https://www.swpu.edu.cn/dky/szdw/jsml/jcdzjys/js1/yyl.htm), PhD,  **SouthWest Petroleum University**
-- [Gang Rao](https://www.swpu.edu.cn/dky/szdw/jsml/jcdzjys/js/rg.htm),  Professor,  **SouthWest Petroleum University**
+- [Gang Rao](https://www.swpu.edu.cn/dky/szdw/jsml/jcdzjys/js/rg.htm), Research Professor, **SouthWest Petroleum University**
 - Jinhang Zheng, **China University of Petroleum (East China)**
 - Huaibo Zhao, **China University of Petroleum, Beijing**
 - Chao Zhou,  **University of Chinese Academy of Sciences**
@@ -89,6 +89,24 @@ subtitle = ""
 - Yaoyao Zou, **Wuhan Geological Survey Center, China Geological Survey**
 - Zhe Wang, **Northeast Petroleum University**
 - Yutao Liu, **China University of Petroleum (East China)**
+- [Xiaogan Cheng](https://mypage.zju.edu.cn/0099139/592577.html), Professor, **Zhejiang University**
+- Xin Li, **Northeast Petroleum University**
+- [Qingfeng Meng](https://geori.upc.edu.cn/2021/0513/c10382a335351/page.htm), Professor, **China University of Petroleum (East China)**
+- Qingtao Guo, **China University of Petroleum, Beijing**
+- Yangping Wei, **Chinese Academy of Geological Sciences**
+- [Yuqing Zhang](http://scholar.cugb.edu.cn/scholar/scholarDetail/3034.shtml), Associate Professor, **China University of Geosciences Beijing**
+- [Zhigang Li](https://gs.sysu.edu.cn/teacher/LiZhigang), Associate Professor, **Sun Yat-sen University**
+- Zeqing Guo, **Research Institute of Petroleum Exploration & Development**
+- Zhengyi Tong, **Southwest Geophysical Research Institute, BGP INC., CNPC**
+- Jian Cui, **Northwest Branch, Research Institute of Petroleum Exploration & Development**
+- Siyu Jiang, **Qinghai University**
+- Jixiang Xiao, **Northeast Petroleum University**
+- Wenlong Xu, **Chengdu University of Technology**
+- Chenglin Xu, **Shandong University of Science and Technology**
+- [Xiang Ge](https://grzy.cug.edu.cn/gexiang/zh_CN/index/29928/list/index.htm), Distinguished Associate Professor, **China University of Geosciences (Wuhan)**
+- Shuang Li, **China University of Geosciences (Wuhan)**
+- Xinyue Liao, **Zhejiang University**
+- Jian Song, **Exploration and Development Research Institute, Sinopec Shengli Oilfield**
 
 {{%/ row %}}
 

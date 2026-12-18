@@ -30,16 +30,16 @@ slug: 20220922
 - 理论：构造模拟与离散元
 - 软件：ZDEM简介与操作演示
 
-实战中，讲解了示例 [一个示例学会ZDEM](/example/ex1_push/) ，并提供9个示例脚本。
+实战中，讲解了示例 [一个示例学会ZDEM](https://doc.geovbox.com/latest/push/) ，并提供9个示例脚本。
 其中，7个示例为公开状态。
 
-- [一个示例学会ZDEM](/example/ex1_push/) 
-- [剥蚀](/example/ex2_syn_erosion/) 
-- [沉积](/example/ex3_syn_sedimentaion/) 
-- [断层](/example/ex4_pre_struct/) 
-- [滑脱层](/example/ex5_detachment/) 
-- [古隆起](/example/ex6_palaeohigh/) 
-- [刚性基底 伸展构造](/example/ex7_extens_rigid/)
+- [一个示例学会ZDEM](https://doc.geovbox.com/latest/push/) 
+- [剥蚀](https://doc.geovbox.com/latest/struct/ex2_syn_erosion/) 
+- [沉积](https://doc.geovbox.com/latest/struct/ex3_syn_sedimentaion/) 
+- [断层](https://doc.geovbox.com/latest/struct/ex4_pre_struct/) 
+- [滑脱层](https://doc.geovbox.com/latest/struct/ex5_detachment/) 
+- [古隆起](https://doc.geovbox.com/latest/struct/ex6_palaeohigh/) 
+- [刚性基底 伸展构造](https://doc.geovbox.com/latest/struct/ex7_extens_rigid/)
 - 伸展构造韧性基底 (待公开)
 - 任意形状基底生成 (待公开)
 

@@ -15,8 +15,8 @@ slug: 20210323
 ---
 
 > Script and Data Download:
-> Nail Coordinates: [init_xyr.dat](chrome-extension://ebldafnijcbblaaabcehdamipojmicmg/init_xyr.dat)
-> VBOX Script: [normal_distribution.py](chrome-extension://ebldafnijcbblaaabcehdamipojmicmg/normal_distribution.py)normal_distribution.py)
+> Nail Coordinates: [init_xyr.dat](init_xyr.dat)
+> VBOX Script: [normal_distribution.py](normal_distribution.py)
 
 
 

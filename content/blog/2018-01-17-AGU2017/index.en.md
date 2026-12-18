@@ -12,7 +12,7 @@ tags:
 ---
 
 
-Download：[posters](Li2017_Poster_AGU.pdf)
+Download: [posters](Li2017_Poster_AGU.pdf)
 
 
 

@@ -12,7 +12,7 @@ slug: 20200528
 
 ### Course Playback
 
-- geovbox@Bilibili　https://www.bilibili.com/video/BV1st4y1C7b5?p=2
+- geovbox@Bilibili https://www.bilibili.com/video/BV1st4y1C7b5?p=2
 
 ### Tencent Meeting (Ended)  
 
@@ -24,14 +24,13 @@ slug: 20200528
 
 - Presentation Title: Session 2 Software: Introduction to VBOX and Operation Demonstration
 - Presenter: Li Changsheng
-- Content Summary：  
-  - [An Example to Learn VBOX](/example/push/) 
-  - [Erosion](/example/syn_erosion/) 
-  - [Sedimentation](/example/syn_sedimentaion/) 
-  - [Faults](/example/pre_struct/) 
-  - [Detachment Layer](/example/ex5_detachment/) 
-  - [Palaeohigh](/example/ex6_palaeohigh/) 
-  - [Extension Structure with Rigid Base](/example/ex7_extens_rigid/)
+- Content Summary: - [An Example to Learn VBOX](https://doc.geovbox.com/latest/push/) 
+  - [Erosion](https://doc.geovbox.com/latest/struct/ex2_syn_erosion/) 
+  - [Sedimentation](https://doc.geovbox.com/latest/struct/ex3_syn_sedimentaion/) 
+  - [Faults](https://doc.geovbox.com/latest/struct/ex4_pre_struct/) 
+  - [Detachment Layer](https://doc.geovbox.com/latest/struct/ex5_detachment/) 
+  - [Palaeohigh](https://doc.geovbox.com/latest/struct/ex6_palaeohigh/) 
+  - [Extension Structure with Rigid Base](https://doc.geovbox.com/latest/struct/ex7_extens_rigid/)
   - Extension Structure with Ductile Base [See Paper](http://t.cn/A6hj2FNU) 
 - This course is recommended by experts Guanshuwei from the Research Institute of Petroleum Exploration and Development, China Petroleum, and Professor He Dengfa from the School of Energy at China University of Geosciences (Beijing), comprising three sessions:  
   - Session 1 Theory: Tectonic Simulation and Discrete Elements [Playback Completed](https://www.bilibili.com/video/BV1st4y1C7b5/)
@@ -48,14 +47,14 @@ slug: 20200528
 - YADE https://yade-dem.org/doc/
 
 
-{{< figure src="/example/push/colorbar.png" title="" width="600px" >}}
+{{< figure src="https://doc.geovbox.com/latest/_images/colorbar.png" title="" width="600px" >}}
 <h5> </h5>
-{{< figure src="/example/push/shearSS.gif" title="" width="600px" >}}
+{{< figure src="https://doc.geovbox.com/latest/_images/shearSS.gif" title="" width="600px" >}}
 <center><h5>Units (km)<br><br>Evolution Process of Tectonic Deformation and Stress-Strain</h5></center>
 
-{{< figure src="/example/ex5_detachment/detachment.gif" title="Detachment Layer" width="600px" >}}
-{{< figure src="/example/ex6_palaeohigh/palaeohigh.gif" title="Palaeohigh" width="600px" >}}
-{{< figure src="/example/ex7_extens_rigid/extens_rigid.gif" title="Extension Structure with Rigid Base" width="600px" >}}
+{{< figure src="https://doc.geovbox.com/latest/_images/detachment.gif" title="Detachment Layer" width="600px" >}}
+{{< figure src="https://doc.geovbox.com/latest/_images/palaeohigh.gif" title="Palaeohigh" width="600px" >}}
+{{< figure src="https://doc.geovbox.com/latest/_images/extens_rigid.gif" title="Extension Structure with Rigid Base" width="600px" >}}
 
 {{< figure src="3.png" title="Next week, we will invite Xu Wenqiao from Nanjing University and Xin Wen from Zhejiang University to explain their research published in the Journal of Geology." >}}
 

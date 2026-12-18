@@ -11,7 +11,7 @@ slug: 20191219
 
 本次课程分两次进行，第一天讲授理论，第二天上机实践。  
 
-VBOX安装在[四个高性能计算平台](https://geovbox.com/hpc/)，课程中将提供计算平台一天的免费使用权。  
+VBOX安装在[四个高性能计算平台](https://doc.geovbox.com/latest/hpc/)，课程中将提供计算平台一天的免费使用权。  
 如需继续使用VBOX，按照 [南京大学高性能计算中心账户开通方法](https://doc.geovbox.com/latest/hpc/) 申请账户。
 
 ### 第一天　理论

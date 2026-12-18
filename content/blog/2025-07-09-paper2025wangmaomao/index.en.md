@@ -1,5 +1,5 @@
 ---
-title: Effects of incoming polygonal fault systems on  subduction zone and slow slip behavior（Science Advances）
+title: Effects of incoming polygonal fault systems on  subduction zone and slow slip behavior (Science Advances)
 date: 2025-07-09
 categories:
     - article
@@ -56,4 +56,4 @@ Maomao Wang<sup>1*</sup>, Philip M. Barnes<sup>2</sup>, Demian Saffer<sup>3</sup
 
 ### References
 
-Due to space limitations, please refer to the full list of references：Wang M, Barnes P M, Saffer D, et al. (2025). Effects of incoming polygonal fault systems on subduction zone and slow slip behavior. Science Advances, 11(27): eadu4227. https://www.science.org/doi/epdf/10.1126/sciadv.adu4227
+Due to space limitations, please refer to the full list of references: Wang M, Barnes P M, Saffer D, et al. (2025). Effects of incoming polygonal fault systems on subduction zone and slow slip behavior. Science Advances, 11(27): eadu4227. https://www.science.org/doi/epdf/10.1126/sciadv.adu4227

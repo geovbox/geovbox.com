@@ -14,13 +14,13 @@ slug: 20200513
 
 ### Course Playback
 
-- Bilibili　https://www.bilibili.com/video/BV1AC4y1p7KJ/
+- Bilibili https://www.bilibili.com/video/BV1AC4y1p7KJ/
 
 ### Tencent Meeting (Ended)  
 
 - **Course Time: 2020/5/15 19:00-21:00**
-- Click to Join：https://meeting.tencent.com/s/QItAu0F7kUOG  
-- Meeting ID：397 756 829  
+- Click to Join: https://meeting.tencent.com/s/QItAu0F7kUOG  
+- Meeting ID: 397 756 829  
 - Meeting ID: https://meeting.tencent.com/l/nhCMLpFYjLeF  
 - Meeting Password: 200515
 
@@ -42,7 +42,7 @@ slug: 20200513
 {{< figure src="2.png" title="" >}}
 {{< figure src="3.png" title="" >}}
 {{< figure src="4.png" title="" >}}
-{{< figure src="5.png" title="部分内容" >}}
+{{< figure src="5.png" title="Selected content" >}}
 
 ---
 Translator: Zhu Suqin

@@ -14,7 +14,7 @@ slug: 20200605
 
 ### Course Playback
 
-- geovbox@Bilibili　https://www.bilibili.com/video/BV1st4y1C7b5?p=3
+- geovbox@Bilibili https://www.bilibili.com/video/BV1st4y1C7b5?p=3
 
 ### Tencent Meeting (Ended) 
 
@@ -58,8 +58,7 @@ This session invites graduate students Xu Wenqiao from Nanjing University and Xi
 3. Study on the Controlling Factors of Structural Deformation of the Fore-thrust Belt at the Southwestern Tianshan Based on Discrete Element Numerical Simulation
 
     - Presenter: Xin Wen
-    - Content Summary：
-        - Introduction to geological background: distribution map and survey line positions of the fold-thrust belt in the northwestern margin of the Kashgar region of Xinjiang.
+    - Content Summary: - Introduction to geological background: distribution map and survey line positions of the fold-thrust belt in the northwestern margin of the Kashgar region of Xinjiang.
         - Initial model setup:
             - Experiment 1: Initial model with pre-existing faults;
             - Experiment 2: Weakly cohesive detachment layer initial model;

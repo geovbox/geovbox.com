@@ -30,16 +30,16 @@ Content:
 - Theory: Structural Simulation and Discrete Element Method
 - Software: Introduction and Operation Demonstration of ZDEM
 
-During the practical session, the example [Learning ZDEM with One Example](/example/ex1_push/)was explained, and 9 example scripts were provided.
+During the practical session, the example [Learning ZDEM with One Example](https://doc.geovbox.com/latest/push/)was explained, and 9 example scripts were provided.
 Among them, 7 examples are publicly available:
 
-- [Learning ZDEM with One Example](/example/ex1_push/) 
-- [Erosion](/example/ex2_syn_erosion/) 
-- [Sedimentation](/example/ex3_syn_sedimentaion/) 
-- [Fault](/example/ex4_pre_struct/) 
-- [Detachment](/example/ex5_detachment/) 
-- [Palaeohigh](/example/ex6_palaeohigh/) 
-- [Extensional Structure with Rigid Basement](/example/ex7_extens_rigid/)
+- [Learning ZDEM with One Example](https://doc.geovbox.com/latest/push/) 
+- [Erosion](https://doc.geovbox.com/latest/struct/ex2_syn_erosion/) 
+- [Sedimentation](https://doc.geovbox.com/latest/struct/ex3_syn_sedimentaion/) 
+- [Fault](https://doc.geovbox.com/latest/struct/ex4_pre_struct/) 
+- [Detachment](https://doc.geovbox.com/latest/struct/ex5_detachment/) 
+- [Palaeohigh](https://doc.geovbox.com/latest/struct/ex6_palaeohigh/) 
+- [Extensional Structure with Rigid Basement](https://doc.geovbox.com/latest/struct/ex7_extens_rigid/)
 - Extensional Structure with Ductile Basement (To be released)
 - Arbitrary Shape Basement Generation (To be released)
 

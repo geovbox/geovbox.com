@@ -11,11 +11,10 @@ images:
 slug: 20210724
 ---
 
-#### Paper Download：
-[Yanjie Feng (2019). Analysis and Simulation of Multi-Detachment Fold-Thrust Structures - Taking the Majiaba Fault in the Longmen Shan Fault as an Example. **Undergraduate Thesis**. Nanjing University.](https://pan.baidu.com/s/1JWORiC034DwWscT9SiLrGQ) Extraction Code `zdem`  
+#### Paper Download: [Yanjie Feng (2019). Analysis and Simulation of Multi-Detachment Fold-Thrust Structures - Taking the Majiaba Fault in the Longmen Shan Fault as an Example. **Undergraduate Thesis**. Nanjing University.](https://pan.baidu.com/s/1JWORiC034DwWscT9SiLrGQ) Extraction Code `zdem`  
 
-#### Title：Analysis and Simulation of Multi-Detachment Fold-Thrust Structures - Taking the Majiaba Fault in the Longmen Shan Fault as an Example
-#### Author：Yanjie Feng
+#### Title: Analysis and Simulation of Multi-Detachment Fold-Thrust Structures - Taking the Majiaba Fault in the Longmen Shan Fault as an Example
+#### Author: Yanjie Feng
 #### Abstract
 Based on discrete element numerical simulation technology, this paper designs multiple sets of 2D horizontal compression experiments to simulate the formation and evolution processes of multi-detachment fold-thrust belts. It analyzes the deformation mechanisms of multi-detachment fold-thrust belts and draws the following conclusions:
 
@@ -24,8 +23,7 @@ Based on discrete element numerical simulation technology, this paper designs mu
 3.The discrete element numerical simulation method can, to a certain extent, quantitatively explain the evolution processes and deformation mechanisms of fold-thrust structures, showing good development prospects.
 
 #### Keywords: Detachment Layer; Discrete Element Model; Fold-Thrust Belt; Structural Deformation
-#### Table of Contents：
-* Chapter 1 Introduction
+#### Table of Contents: * Chapter 1 Introduction
     - 1.1 Significance of Research and Basis for Topic Selection
     - 1.2 Current Status of Quantitative Research on Structural Deformation
     - 1.3 Innovations

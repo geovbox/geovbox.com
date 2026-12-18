@@ -17,6 +17,7 @@ make clean     # 删除 public/ resources/ assets/jsconfig.json
 ```
 
 没有测试套件。"测试"= 本地 `hugo` 构建无报错 + `hugo server` 中目视检查页面（中英文两个版本都看）。
+较大改动后可 `hugo --destination <临时目录>` 构建，再扫描生成的 HTML 中所有站内 `href`/`src` 是否指向存在的文件（忽略 `whatsapp://` 分享链接和模板占位 `{{relpermalink}}`）。
 
 ## CI（.github/workflows）
 
@@ -90,7 +91,11 @@ slug: 20261109      # 最终 URL 为 /blog/<slug>/；历史上用 YYYYMMDD
 
 ### 通用
 
-- 中英双语：中文是默认语言（无 URL 前缀），英文在 `/en/`。改中文内容时检查对应 `.en.md` 是否也需改。
+- 中英双语：中文是默认语言（无 URL 前缀），英文在 `/en/`。改中文内容时检查对应 `.en.md` 是否也需改（首页 video/users/hero/download/contact 和李长圣简历最容易漏同步）。
+- 英文页面中的站内链接要带 `/en/` 前缀（如 `/en/blog/20200521/`、`/en/about/lichangsheng/`）；只有中文页的人员（wuzhenyun、xuwenqiao）才链到 `/about/...`。
+- 英文页面不要留中文全角标点（`：，（）、。`）和中文小标题；中文文件名的图片引用照旧保留。
+- 示例/图库/超算说明都在手册站：`https://doc.geovbox.com/latest/push/`、`.../latest/struct/exN_xxx/`、`.../latest/gallery/`、`.../latest/hpc/`、图片在 `.../latest/_images/`。本站已没有 `/example/`、`/gallery/`、`/hpc/`、`/download/` 路径。
+- 英文站的标题、页脚、SEO 描述、日期格式在 `languages.yaml` 的 `en.params` 中覆盖。注意：`en.params` 下的某个键（如 `marketing`、`footer`、`locale`）会**整块替换** `params.yaml` 中同名块，改 `params.yaml` 这些块时要同步改 `languages.yaml`。
 - 新闻/论文中的外部链接优先用 DOI（`https://doi.org/...`）。
 - 提交信息简短，中文或英文均可，惯例如 `add <姓名> <年份> paper`、`update lichangsheng cv, users`。
 
@@ -100,6 +105,7 @@ slug: 20261109      # 最终 URL 为 /blog/<slug>/；历史上用 YYYYMMDD
 - `images:` 和 `figure src=` 引用的文件名必须与目录中实际文件完全一致（注意空格、大小写、扩展名），否则构建可能告警或图片 404。
 - 正文中出现的 `{{< >}}` / `{{% %}}` 是 Hugo 短代码，不要当普通文本改写或转义。
 - `config.yaml` 的 `cascade` 和 `permalinks` 会影响全站 URL；改动会导致旧链接失效（`disableAliases: true`，无自动跳转）。
+- `static/blog/video-totorial-publish/` 和 `static/en/blog/video-totorial-publish/` 是旧拼写网址的跳转页（指向 `video-tutorial-publish`），保留以免外部旧链接失效。改文章 slug 时可用同样方式加跳转页（`disableAliases: true`，Hugo 不会自动生成）。
 - 不要删除 `static/CNAME`（PR 预览流程会在 CI 中临时删除，本地不需要）。
 - 百度统计 ID 在 `params.yaml` 的 `marketing.analytics.baidu_tongji`，勿随意改。
 - 删除个人照片目录中的 `Thumbs.db` 之类系统文件，不要提交。

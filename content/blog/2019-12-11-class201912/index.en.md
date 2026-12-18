@@ -11,7 +11,7 @@ slug: 20191219
 
 This course will be conducted in two sessions: theoretical lectures on the first day and practical hands-on exercises on the second day.  
 
-The VBOX will be installed on [four high-performance computing platforms](https://geovbox.com/hpc/), and participants will receive one day of free access to the computing platform during the course.   
+The VBOX will be installed on [four high-performance computing platforms](https://doc.geovbox.com/latest/hpc/), and participants will receive one day of free access to the computing platform during the course.   
 To continue using VBOX, please apply for an account according to the [Nanjing University High-Performance Computing Center account activation method](https://doc.geovbox.com/latest/hpc/).
 
 ### Day One: Theory

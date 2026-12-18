@@ -12,9 +12,37 @@ zh:
 en:
   languageCode: en
   # contentDir: content/en
-  # title: English website title...
-  # params:
-    # description: Site description in English...
+  title: 'ZDEM Official Website'
+  # Note: a key under params replaces the whole block of the same name in params.yaml,
+  # so each block below repeats every setting from params.yaml.
+  params:
+    marketing:
+      seo:
+        site_type: Organization
+        local_business_type: ''
+        org_name: ''
+        description: 'Official website for ZDEM users'
+        twitter: ''
+      analytics:
+        google_analytics: ''
+        baidu_tongji: '3b4b7fe5371618b984124ff194544bed'
+      verification:
+        google: ''
+        baidu: ''
+    footer:
+      block: minimal
+      copyright:
+        notice: '© 2017 – {year} ZDEM Official Website.'
+        license:
+          enable: false
+          allow_derivatives: false
+          share_alike: true
+          allow_commercial: false
+      show_translations: true
+    locale:
+      date_format: 'Jan 2, 2006'
+      time_format: '3:04 PM'
+      address_format: en-us
   menu:
     main:
       - name: Home

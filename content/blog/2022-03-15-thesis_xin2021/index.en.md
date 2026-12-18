@@ -11,8 +11,7 @@ images:
 slug: 20230315
 ---
 
-#### Paper Download：
-[Wen Xin (2021). Study on the Control Factors of Structural Deformation in the Southwestern Tianshan Piedmont Thrust Belt: Based on Discrete Element Numerical Simulation. **Master's Thesis**. Zhejiang University.](https://kns.cnki.net/kcms/detail/detail.aspx?filename=1022401115.nh&dbcode=CMFD&dbname=CMFD2022&v=vYLskAae-kRbfWamkMVYDbEC0D9yhdwvELrXuIsr1SwyGyi3UJFE11z7bBAEeGHb) 
+#### Paper Download: [Wen Xin (2021). Study on the Control Factors of Structural Deformation in the Southwestern Tianshan Piedmont Thrust Belt: Based on Discrete Element Numerical Simulation. **Master's Thesis**. Zhejiang University.](https://kns.cnki.net/kcms/detail/detail.aspx?filename=1022401115.nh&dbcode=CMFD&dbname=CMFD2022&v=vYLskAae-kRbfWamkMVYDbEC0D9yhdwvELrXuIsr1SwyGyi3UJFE11z7bBAEeGHb) 
 
 #### Title: Study on the Control Factors of Structural Deformation in the Southwestern Tianshan Piedmont Thrust Belt: Based on Discrete Element Numerical Simulation
 #### Author:Wen Xin

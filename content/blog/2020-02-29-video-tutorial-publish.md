@@ -7,7 +7,7 @@ categories:
     - 新闻
 authors:
     - 李长圣
-slug: video-totorial-publish
+slug: video-tutorial-publish
 ---
 
 经过近半个月（2020/02/18-2020/02/29）精心制作，今天ZDEM初级视频教程终于上线了！

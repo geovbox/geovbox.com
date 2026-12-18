@@ -33,11 +33,11 @@ With the gradual development of China's petroleum geological theory and explorat
 {{< figure src="40.PNG" title=""  >}}
 {{< figure src="42.PNG" title="PPT Express"  >}}
 
-- 2021 CCF National Annual Academic Conference on High-Performance Computing（CCF HPC China 2021）Official Website https://hpcchina.ccf.org.cn/
-- The 8th Forum on Domestic Application Software for detailed information, please visit：https://mp.weixin.qq.com/s/7rardQGBNbLVjiXfLW75FQ
+- 2021 CCF National Annual Academic Conference on High-Performance Computing (CCF HPC China 2021)Official Website https://hpcchina.ccf.org.cn/
+- The 8th Forum on Domestic Application Software for detailed information, please visit: https://mp.weixin.qq.com/s/7rardQGBNbLVjiXfLW75FQ
 - ZDEM3D Preview https://3d.geovbox.com/
 - Follow ZDME on WeChat 
-{{< figure src="https://geovbox.com/about/qrcode_for_gh_476c8523e40a_258.jpg" alt="geovbox" title="" position="left" caption="geovbox" captionPosition="left" captionStyle="color: red;" >}}
+{{< figure src="/media/qrcode_for_gh_476c8523e40a_258.jpg" alt="geovbox" title="" position="left" caption="geovbox" captionPosition="left" captionStyle="color: red;" >}}
 
 ---
 

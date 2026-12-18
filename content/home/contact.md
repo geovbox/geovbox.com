@@ -64,7 +64,7 @@ subtitle = ""
 - <i class="fa-solid fa-location-dot"></i> 地址：江西省南昌市经开区青岚大道666号
 - <i class="fas fa-envelope"></i> 使用建议及投稿请联系: [sheng0619@163.com](mailto:sheng0619@163.com)
 - <i class="fab fa-github"></i> GitHub [@geovbox.com](https://github.com/geovbox) 上提交
-  [Issue](https://github.com/geovbox/geovbox.com/issues) 或 [参与讨论](https://github.com/geovbox/geovbox.com/discussions)
+  [Issue](https://github.com/geovbox/geovbox.com/issues)
   
 {{% /col %}}
 
@@ -475,4 +475,4 @@ subtitle = ""
 
 ---
 
-友情链接： <a href="https://hpcc.nju.edu.cn/">南京大学高性能计算中心</a>　<a href="https://sheng.geovbox.com/">李长圣的个人主页</a>　<a href="https://qiao.geovbox.com/">徐雯峤的个人主页</a> 　<a href="https://hmakse.ccny.cuny.edu/software-and-data/">Pro. Hernan Makse的软件下载</a>　<a href="http://epub.sipo.gov.cn/">中国专利公布公告</a>
+友情链接： <a href="https://hpcc.nju.edu.cn/">南京大学高性能计算中心</a>　<a href="https://sheng.geovbox.com/">李长圣的个人主页</a>　<a href="https://qiao.geovbox.com/">徐雯峤的个人主页</a> 　<a href="https://hmakse.ccny.cuny.edu/software-and-data/">Pro. Hernan Makse的软件下载</a>　<a href="https://epub.cnipa.gov.cn/">中国专利公布公告</a>

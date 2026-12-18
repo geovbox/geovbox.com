@@ -37,5 +37,5 @@ slug: 20211019
 - 第八届“国产应用软件”专题论坛 详细介绍见：https://mp.weixin.qq.com/s/7rardQGBNbLVjiXfLW75FQ
 - ZDEM3D预览 https://3d.geovbox.com/
 - 关注ZDME 微信公众号 
-{{< figure src="https://geovbox.com/about/qrcode_for_gh_476c8523e40a_258.jpg" alt="geovbox" title="" position="left" caption="geovbox" captionPosition="left" captionStyle="color: red;" >}}
+{{< figure src="/media/qrcode_for_gh_476c8523e40a_258.jpg" alt="geovbox" title="" position="left" caption="geovbox" captionPosition="left" captionStyle="color: red;" >}}
 

@@ -22,8 +22,7 @@ The Discrete Element Method (DEM), as a novel approach for studying structural d
 4. Focusing on the Cenozoic Kuqa fold-thrust belt, mesoscopic parameters corresponding to rock salt macro-properties were calibrated. Numerical simulations demonstrated that syn-tectonic sedimentation critically controls deformation partitioning, revealing its key role in the Qiulitag salt diapir evolution. Salt produces vertically stratified deformation: sub-salt structures feature closely spaced thrust faults, while supra-salt domains develop broad folds. Initial salt basin width was identified as the primary factor controlling along-strike structural variability in western Kuqa. Lateral segmentation of deformation results from variations in initial salt basin width and thickness. Stress stratification divides the section into three domains: maximum stress below salt, minimum stress within salt, and intermediate stress above salt. Salt flow exhibits directional preference, with layer-parallel movement enhanced by syn-tectonic sedimentation, showing overall flow direction consistent with compression.
 
 #### Keywords: discrete element method; parallel computing; stress-strain; thrust wedge; salt tectonics
-#### Contents：
-1. Prolegomenon
+#### Contents: 1. Prolegomenon
     + 1.1 Significance of Research and Rationale for Topic Selection 
     + 1.2 Research Status of Quantitative Analysis Methods for Tectonic Deformation 
         + 1.2.1 Balanced cross - section technique 
@@ -114,10 +113,9 @@ The Discrete Element Method (DEM), as a novel approach for studying structural d
 
 #### Invention Patent
 1. **LI C.S.**,Rong Ren,Shuwei Guan,Hongwei Yin. A Discrete Element-Based Simulation Method and Device for the Uplift Process of Paleo-Uplifts [P]. Application Date: 2021. (To be Published)
-- [**LI C.S.**,YIN H.W.,Zhenyun Wu,Dong Jia,Wenqiao Xu,Wei Wang. A Discrete Element-Based Simulation Method for the Extension Process of Rift Basins[P]. CN111008472A,Application Date：2019-12-02](https://kns8.cnki.net/kcms/detail/detail.aspx?dbcode=SCPD&dbname=SCPD2020&filename=CN111008472A)  
+- [**LI C.S.**,YIN H.W.,Zhenyun Wu,Dong Jia,Wenqiao Xu,Wei Wang. A Discrete Element-Based Simulation Method for the Extension Process of Rift Basins[P]. CN111008472A,Application Date: 2019-12-02](https://kns8.cnki.net/kcms/detail/detail.aspx?dbcode=SCPD&dbname=SCPD2020&filename=CN111008472A)  
 
-#### Software Copyright：
-1. **Post-processing System for Discrete Element Numerical Simulation** V1.0. East China University of Technology, Jun Zhong, **LI C.S.**, Wenqiao Xu,Huajing Wei , Zhenyun Wu. **2021**.  
+#### Software Copyright: 1. **Post-processing System for Discrete Element Numerical Simulation** V1.0. East China University of Technology, Jun Zhong, **LI C.S.**, Wenqiao Xu,Huajing Wei, Zhenyun Wu. **2021**.  
 - **Virtual Sandbox Software** V1.0. Nanjing University. **2015**  
 
 ---

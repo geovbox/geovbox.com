@@ -27,19 +27,15 @@ Accepted on 05 May 2021
 {{< figure src="dem_and_am16.jpg" title="" width="600px" >}}
 <center><h5>"The first image (AM) shows the physical model; the second image (DEM) shows the discrete element numerical simulation; the third image shows the DEM deformation strain diagram.</h5></center>
 
-## ZDEM script: 
+## ZDEM script:
 
-1. deposition process. [gen.py](gen.py) is as follows：
+1. deposition process. [gen.py](gen.py) is as follows: {{< includecode "gen.py" bash >}}
 
-    {{< includecode "gen.py" bash >}}
-
-2. push process. [push.py](push.py) is as follows：
-
-    {{< includecode "push.py" bash >}}
+2. push process. [push.py](push.py) is as follows: {{< includecode "push.py" bash >}}
 
 ## The quantitative method of the thrust wedge based on mesh (Data) 
 
-> Download：[analogmodel.7z](analogmodel.7z) 
+> Download: [analogmodel.7z](analogmodel.7z) 
 
 The images of the analog model.
 

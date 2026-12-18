@@ -19,18 +19,18 @@ slug: 2019061
 课程首先讲解离散元原理，介绍VBOX使用方法。实战中，讲解8个示例，并提供了示例脚本。
 8示例为：
 
-- [一个示例学会VBOX](/example/ex1_push/) 
-- [剥蚀](/example/ex2_syn_erosion/) 
-- [沉积](/example/ex3_syn_sedimentaion/) 
-- [断层](/example/ex4_pre_struct/) 
-- [滑脱层](/example/ex5_detachment/) 
-- [古隆起](/example/ex6_palaeohigh/) 
-- [刚性基底 伸展构造](/example/ex7_extens_rigid/)
+- [一个示例学会VBOX](https://doc.geovbox.com/latest/push/) 
+- [剥蚀](https://doc.geovbox.com/latest/struct/ex2_syn_erosion/) 
+- [沉积](https://doc.geovbox.com/latest/struct/ex3_syn_sedimentaion/) 
+- [断层](https://doc.geovbox.com/latest/struct/ex4_pre_struct/) 
+- [滑脱层](https://doc.geovbox.com/latest/struct/ex5_detachment/) 
+- [古隆起](https://doc.geovbox.com/latest/struct/ex6_palaeohigh/) 
+- [刚性基底 伸展构造](https://doc.geovbox.com/latest/struct/ex7_extens_rigid/)
 - 伸展构造 韧性基底 (待发布)
 
-{{< figure src="/example/ex5_detachment/detachment.gif" title="滑脱层" width="600px" >}}
-{{< figure src="/example/ex6_palaeohigh/palaeohigh.gif" title="古隆起" width="600px" >}}
-{{< figure src="/example/ex7_extens_rigid/extens_rigid.gif" title="刚性基底 伸展构造" width="600px" >}}
+{{< figure src="https://doc.geovbox.com/latest/_images/detachment.gif" title="滑脱层" width="600px" >}}
+{{< figure src="https://doc.geovbox.com/latest/_images/palaeohigh.gif" title="古隆起" width="600px" >}}
+{{< figure src="https://doc.geovbox.com/latest/_images/extens_rigid.gif" title="刚性基底 伸展构造" width="600px" >}}
 
 感谢 各位老师同学的支持。
 

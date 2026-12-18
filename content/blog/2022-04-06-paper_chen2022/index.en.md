@@ -22,7 +22,7 @@ Control of mechanical stratigraphy on the stratified style of strike-slip faults
 
 #### Authors
 
-Jiajun Chen<sup>1, 2</sup>， Dengfa He<sup>1, 2</sup>, Fanglei Tian<sup>1, 2</sup>, Cheng Huang<sup>3</sup>, Debo Ma<sup>4</sup>, Weikang Zhang<sup>1, 2</sup>
+Jiajun Chen<sup>1, 2</sup>, Dengfa He<sup>1, 2</sup>, Fanglei Tian<sup>1, 2</sup>, Cheng Huang<sup>3</sup>, Debo Ma<sup>4</sup>, Weikang Zhang<sup>1, 2</sup>
 
 1. School of Energy Resources, China University of Geosciences Beijing, Beijing 100083, China
 2. Key Laboratory of Marine Reservoir Evolution and Hydrocarbon Enrichment Mechanism, Ministry of Education, Beijing 100083, China
@@ -58,7 +58,7 @@ Caption: 2D numerical simulation results of the 4 models, including the (a, d, g
 
 #### Acknowledgments
 
-The authors wish to thank the Northwest Oilfield Branch Company (SINOPEC) and Research Institute of Petroleum Exploration and Development (CNPC) for granting access to the data. The numerical calculations in this manuscript were performed at the computing facilities of the High Performance Computing Center (HPCC) of Nanjing University. This research was financially supported by the National Natural Science Foundation of China [grant number U19B6003-01] and the National Key Research and Development Program of China [grant number 2017YFC0601405]. The authors would like to thank Julia K. Morgan for generously sharing their postprocessing scripts and algorithms, which have been used to process and display the model outputs presented here. 
+The authors wish to thank the Northwest Oilfield Branch Company (SINOPEC) and Research Institute of Petroleum Exploration and Development (CNPC) for granting access to the data. The numerical calculations in this manuscript were performed at the computing facilities of the High Performance Computing Center (HPCC) of Nanjing University. This research was financially supported by the National Natural Science Foundation of China [grant number U19B6003-01] and the National Key Research and Development Program of China [grant number 2017YFC0601405]. The authors would like to thank Julia K. Morgan for generously sharing their postprocessing scripts and algorithms, which have been used to process and display the model outputs presented here.
 
 #### References
 
@@ -69,13 +69,13 @@ Willis, B., 1893. The mechanics of Appalachian structure. In: US Geol. Survey. 1
 Laubach, S.E., Lander, R.H., Criscenti, L.J., et al, 2019. The role of chemistry in fracture pattern development and opportunities to advance interpretations of geological materials. Rev. Geophys. 57, 1065–1111. https://doi.org/10.1029/2019RG000671
 
 <div id="refer-Yun2021"></div>
-Lu Yun , 2021. Controlling effect of NE strike-slip fault system on reservoir development and hydrocarbon accumulation in the eastern Shunbei area and its geological significance, Tarim Basin. China Petroleum Exploration, 26(03): 41-52.
+Lu Yun, 2021. Controlling effect of NE strike-slip fault system on reservoir development and hydrocarbon accumulation in the eastern Shunbei area and its geological significance, Tarim Basin. China Petroleum Exploration, 26(03): 41-52.
 
 <div id="refer-Den2018"></div>
-Shang Deng ,Huili  Li , Zhongpei Zhang , et al., 2018. Characteristics of differential activities in major strike-slip fault zones and their control on hydrocarbon enrichment in Shunbei area and its surroundings, Tarim Basin. Petroleum and Natural Gas Geology, 39(5): 878-888.
+Shang Deng ,Huili  Li, Zhongpei Zhang, et al., 2018. Characteristics of differential activities in major strike-slip fault zones and their control on hydrocarbon enrichment in Shunbei area and its surroundings, Tarim Basin. Petroleum and Natural Gas Geology, 39(5): 878-888.
 
 <div id="refer-Li2019"></div>
-Changsheng Li , 2019. Quantitative analysis and simulation of fold-thrust belt deformation based on the discrete element method. Ph.D. dissertation. Nanjing: Nanjing University.
+Changsheng Li, 2019. Quantitative analysis and simulation of fold-thrust belt deformation based on the discrete element method. Ph.D. dissertation. Nanjing: Nanjing University.
 
 <div id="refer-Morgan2015"></div>
 Morgan J K., 2015. Effects of cohesion on the structural and mechanical evolution of fold and thrust belts and contractional wedges: Discrete element simulations. Journal of Geophysical Research: Solid Earth, 120(5): 3870-3896.

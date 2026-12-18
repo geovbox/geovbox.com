@@ -49,10 +49,44 @@ subtitle = ""
  css_class = ""
 +++
 
+``ZDEM`` is installed on the [Paratera supercomputing cloud](https://cloud.paratera.com/). Contact the administrator to [apply for an account](https://doc.geovbox.com/latest/hpc/), then log in and use it.
+
+----
+
+{{% row %}}
+
+{{% col "col-12 col-sm-6" %}}
+<div class="featurette-icon"><i class="fab fa-windows"></i></div>
+
+**Login**: [Paratera supercomputing cloud](https://cloud.paratera.com/)
+<br>
+**Administrator**:
+[ZHOU Feng, +86 18627783589](https://doc.geovbox.com/latest/hpc/)
+<br>
+**Hardware**:
+Intel Xeon Platinum 9242 <br>Physical cores per node: 96
+<br>
+**Cost**:
+Charged by CPU time; please contact the administrator for details
+
+{{% /col %}}
+
+{{% col "col-12 col-sm-6" %}}
+<div class="featurette-icon"><i class="fa fa-cloud-download"></i></div>
+
+
+**Post-processing software**:
+[Download from Baidu Netdisk](https://pan.baidu.com/s/1fWjvBPKvayAhWxfij-gAnw), extraction code `zdem`
+
+{{% /col %}}
+
+{{% /row %}}
+
+----
 
 {{< figure src="/home/dems-history.png" title="Series and milestones of DEM papers and programs" width="800px" >}}
 
-**During the development of VBOX/ZDEM, We referred to a large number of materials, i.e., Linear model ([Cundall et al.,1979](https://doi.org/10.1680/geot.1979.29.1.47))，Lattice Solid Model ([Hardy et al.,2009](https://doi.org/10.1016/j.marpetgeo.2007.12.003); [Liu et al.,2013]((https://doi.org/10.1029/2012jb009615)) ), and Hertz-Mindlin [Morgan (2015)](http://onlinelibrary.wiley.com/doi/10.1002/2014JB011455/full), [TRUBAL](https://hmakse.ccny.cuny.edu/software-and-data/), [RICEBAL](https://earthscience.rice.edu/directory/user/100), PFC2D users’ manual (Itasca,2004), [YADE](https://yade-dem.org/doc/). If you are using VBOX for numerical simulations, you need to properly cite the appropriate literature.**
+**During the development of VBOX/ZDEM, we referred to a large number of materials, i.e., Linear model ([Cundall et al.,1979](https://doi.org/10.1680/geot.1979.29.1.47)), Lattice Solid Model ([Hardy et al.,2009](https://doi.org/10.1016/j.marpetgeo.2007.12.003); [Liu et al.,2013](https://doi.org/10.1029/2012jb009615) ), and Hertz-Mindlin [Morgan (2015)](http://onlinelibrary.wiley.com/doi/10.1002/2014JB011455/full), [TRUBAL](https://hmakse.ccny.cuny.edu/software-and-data/), [RICEBAL](https://earthscience.rice.edu/directory/user/100), PFC2D users’ manual (Itasca,2004), [YADE](https://yade-dem.org/doc/). If you are using VBOX for numerical simulations, you need to properly cite the appropriate literature.**
 
 - Reference materials of VBOX:
 	- **Script format:** TRUBAL; RICEBAL; Lian et al.,1994; PFC2D users’ manual

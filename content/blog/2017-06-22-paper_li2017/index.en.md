@@ -8,15 +8,9 @@ authors:
 slug: international-journal-of-geomechanics 
 ---
 
-Download：MATLAB codes [Solve_T1_T2_T3_T4.m](Solve_T1_T2_T3_T4.m) [Fs.m](Fs.m) PFC codes [Fn_T1_T2final.txt](Fn_T1_T2final.txt) [Fs_T3_T4final.txt](Fs_T3_T4final.txt)
+Download: MATLAB codes [Solve_T1_T2_T3_T4.m](Solve_T1_T2_T3_T4.m) [Fs.m](Fs.m) PFC codes [Fn_T1_T2final.txt](Fn_T1_T2final.txt) [Fs_T3_T4final.txt](Fs_T3_T4final.txt)
 
 
-The stability of a single contact system in discrete element model was tested from the analytical solution, see [Full Paper](https://ascelibrary.org/doi/10.1061/%28ASCE%29GM.1943-5622.0001133)。
-
-
-
-
-
----
+The stability of a single contact system in discrete element model was tested from the analytical solution, see [Full Paper](https://ascelibrary.org/doi/10.1061/%28ASCE%29GM.1943-5622.0001133). ---
 
 Translator: Chi Yu

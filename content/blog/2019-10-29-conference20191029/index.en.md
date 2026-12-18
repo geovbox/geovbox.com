@@ -12,10 +12,10 @@ slug: 20191029
 
 
 > The 33rd Topic: Comprehensive Exploration of Mineral Resources in Sedimentary Basins  
-> Location：Beijing International Conference Center, Beijing   
-> Time：October 29, 2019  
-> Presentation Title：The Influence of Substrate Property Differences on the Structural Characteristics and Evolution of the East China Sea Shelf Basin  
-> Authors：**Li Changsheng 1**，Yu Yixin2，Zhou Xinhuai3 ，Chen Shi 2   
+> Location: Beijing International Conference Center, Beijing   
+> Time: October 29, 2019  
+> Presentation Title: The Influence of Substrate Property Differences on the Structural Characteristics and Evolution of the East China Sea Shelf Basin  
+> Authors: **Li Changsheng 1**, Yu Yixin2, Zhou Xinhuai3, Chen Shi 2   
 >
 > 1. School of Earth Sciences, East China University of Technology  
 > 2. School of Earth Sciences, China University of Petroleum (Beijing)  

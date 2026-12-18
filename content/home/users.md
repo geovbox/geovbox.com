@@ -65,16 +65,16 @@ subtitle = ""
 - [**黎广荣**](https://dkxy.ecut.edu.cn/92/3d/c259a37437/page.htm) 副教授 **东华理工大学**
 - [**裴仰文**](http://geori.upc.edu.cn/2019/0505/c10381a204727/page.htm) 教授 **中国石油大学（华东）**
 - [**何登发**](https://www1.cugb.edu.cn/profAbout.action?zgh=2006012028) 教授 **中国地质大学（北京）**
-- [**赵斐宇**](https://sgmt.ecut.edu.cn/6e/b1/c3800a93873/page.htm) 博士 **东华理工大学**
+- [**赵斐宇**](https://sgmt.ecut.edu.cn/8c/d6/c7750a101590/page.htm) 副教授 **东华理工大学**
 - **申方乐**  **河北地质大学**
 - [**李世超**](https://teachers.jlu.edu.cn/Li/zh_CN/index.htm) 教授 **吉林大学**
-- [**杨克基**](https://zyxy.hgu.edu.cn/szdw/dzx.htm) 博士 **河北地质大学**
+- [**杨克基**](https://dqkxxy.hgu.edu.cn/info/1053/1165.htm) 副教授 **河北地质大学**
 - [**周维维**](https://gzy.kmust.edu.cn/info/1072/1672.htm)  博士 **昆明理工大学**
 - **王彦奇** 博士 **中国石油勘探开发研究院**
 - **杨欣**  **成都理工大学**
-- [**陈正乐**](http://edu.cags.ac.cn/teachercontent.php?iid=514)  研究员 **中国地质科学院地质力学研究所**
+- [**陈正乐**](https://www.igm.cgs.gov.cn/rcdw_new/yjxl/yjy/201811/t20181106_470827.html)  研究员 **中国地质科学院地质力学研究所**
 - [**余养里**](https://www.swpu.edu.cn/dky/szdw/jsml/jcdzjys/js1/yyl.htm) 博士 **西南石油大学**
-- [**饶刚**](https://www.swpu.edu.cn/dky/szdw/jsml/jcdzjys/js/rg.htm)  教授 **西南石油大学**
+- [**饶刚**](https://www.swpu.edu.cn/dky/szdw/jsml/jcdzjys/js/rg.htm) 研究员 **西南石油大学**
 - **郑津杭 中国石油大学（华东）**
 - **赵怀博** **中国石油大学（北京）**
 - **周超**  **中国科学院大学**

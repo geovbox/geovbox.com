@@ -13,11 +13,11 @@ slug: 20200724
 
 ### Course Replay
 
-- geovbox@Bilibili　https://www.bilibili.com/video/BV1si4y137DX/
+- geovbox@Bilibili https://www.bilibili.com/video/BV1si4y137DX/
 
 Time: Saturday, July 25, 2020, 14:30-16:00  
 Zoom Meeting ID: 3059179425  
-URL：https://zoom.com.cn/j/3059179425  
+URL: https://zoom.com.cn/j/3059179425  
 
 ### Tectonic Network Forum Session 14: Tectonic Evolution of Orogenic Belts—Longmenshan
 
@@ -32,9 +32,9 @@ URL：https://zoom.com.cn/j/3059179425
     - The simulation results effectively explain the differential distribution of structural strain in the Cenozoic foreland thrust belt of Longmenshan;
     - Experimental design and boundary condition control are worthy of study.
 
-Tectonic physical modeling and numerical simulation can quantitatively analyze the deformation characteristics of fold-thrust belts through accurate boundary conditions and parameter settings. This is an important method for quantifying the deformation processes and mechanisms of fold-thrust belts. Compared to physical modeling, numerical simulation can obtain more information from within the system (such as stress and strain) and has higher reproducibility, with easier boundary condition settings ([Li Changsheng, 2019](chrome-extension://ebldafnijcbblaaabcehdamipojmicmg/index.html#refer-anchor-1)). In the 1970s, Cundall and Strack ([1979](chrome-extension://ebldafnijcbblaaabcehdamipojmicmg/index.html#refer-anchor-1)) proposed the Discrete Element Method (DEM) based on the mechanics of discontinuous media to study various mechanical behaviors of geotechnical materials. This method treats a granular assembly model as a collection of discrete elements, allowing for large displacements between particles, making it particularly suitable for tectonic deformation research and is one of the main directions for future studies on tectonic deformation ([Morgan, 2015](chrome-extension://ebldafnijcbblaaabcehdamipojmicmg/index.html#refer-anchor-3)).
+Tectonic physical modeling and numerical simulation can quantitatively analyze the deformation characteristics of fold-thrust belts through accurate boundary conditions and parameter settings. This is an important method for quantifying the deformation processes and mechanisms of fold-thrust belts. Compared to physical modeling, numerical simulation can obtain more information from within the system (such as stress and strain) and has higher reproducibility, with easier boundary condition settings ([Li Changsheng, 2019](#refer-anchor-1)). In the 1970s, Cundall and Strack ([1979](#refer-anchor-1)) proposed the Discrete Element Method (DEM) based on the mechanics of discontinuous media to study various mechanical behaviors of geotechnical materials. This method treats a granular assembly model as a collection of discrete elements, allowing for large displacements between particles, making it particularly suitable for tectonic deformation research and is one of the main directions for future studies on tectonic deformation ([Morgan, 2015](#refer-anchor-3)).
 
-Associate Professor Wang Maomao will present his latest research findings titled “Cenozoic Tectonic Deformation and Simulation of the Longmenshan” in the Tectonic Network Forum. **The numerical simulation part is completed using the discrete element numerical simulation software VBOX.**
+Associate Professor Wang Maomao will present his latest research findings titled "Cenozoic Tectonic Deformation and Simulation of the Longmenshan" in the Tectonic Network Forum. **The numerical simulation part is completed using the discrete element numerical simulation software VBOX.**
 
 {{< figure src="1.png" title="Poster"  >}}
 

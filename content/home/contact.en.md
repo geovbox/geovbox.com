@@ -59,9 +59,14 @@ subtitle = ""
 
 #### <i class="fa-solid fa-id-badge"></i> Contact Information
 
-- Official QQ group: 432511425 
-- Address: School of Earth Sciences and Engineering, Nanjing University, Nanjing, China
-- Suggestions and Contributions: [sheng0619@163.com](mailto:sheng0619@163.com)
+- <i class="fab fa-qq"></i> Official QQ group: 432511425 
+- <i class="fa-solid fa-location-dot"></i> Address: No. 666 Qinglan Avenue, Economic and Technological Development Zone, Nanchang, Jiangxi, China
+- <i class="fas fa-envelope"></i> Suggestions and contributions: [sheng0619@163.com](mailto:sheng0619@163.com)
+- <i class="fab fa-github"></i> Submit an [Issue](https://github.com/geovbox/geovbox.com/issues) on GitHub [@geovbox](https://github.com/geovbox)
+
+#### <i class="fab fa-weixin"></i> WeChat Official Account
+
+{{< figure src="/media/qrcode_for_gh_476c8523e40a_258.jpg" alt="geovbox" title="" caption="geovbox" >}}
 
 
 #### <i class="fa-solid fa-code"></i> Software Development and Website Maintenance
@@ -75,6 +80,295 @@ subtitle = ""
 	</div> 
 </div>
 
+
+{{< row >}}
+{{% col 6 %}}
+#### <i class="fa-solid fa-user-group"></i> Research Group
+{{% /col %}}
+{{< /row >}}
+
+
+{{< row >}}
+{{% col 6 %}}
+##### <i class="fa-solid fa-graduation-cap"></i> Graduate Students
+{{% /col %}}
+{{< /row >}}
+
+{{< row "featurette" >}}
+
+
+
+{{% col 2 %}}
+<div class="row author-list">
+	<div class="col-xs-6 col-sm-3 col-md-8 col-lg-8">
+		<img src="/about/chiyu/chiyu.png" alt="CHI Yu" class="img-circle" >
+		<div class="author-name"> CHI Yu</div>
+	</div> 
+</div>
+{{% /col %}}
+
+{{% col 2 %}}
+<div class="row author-list">
+	<div class="col-xs-6 col-sm-3 col-md-8 col-lg-8">
+		<img src="/about/zhusuqin/zhusuqin.png" alt="ZHU Suqin" class="img-circle" >
+		<div class="author-name"> ZHU Suqin</div>
+	</div> 
+</div>
+{{% /col %}}
+
+{{% col 2 %}}
+<div class="row author-list">
+	<div class="col-xs-6 col-sm-3 col-md-8 col-lg-8">
+		<a href="https://song.geovbox.com" >
+			<img src="/about/zhangxinsong/zhangxinsong.png" alt="ZHANG Xinsong" class="img-circle" >
+			<div class="author-name"> ZHANG Xinsong</div>
+		</a>
+	</div> 
+</div>
+{{% /col %}}
+
+
+{{< /row >}}
+
+<!-- new col-->
+{{< row >}}
+{{% col 6 %}}
+
+
+
+
+
+{{% /col %}}
+{{< /row >}}
+
+{{< row "featurette" >}}
+
+
+
+{{% col 2 %}}
+<div class="row author-list">
+	<div class="col-xs-6 col-sm-3 col-md-8 col-lg-8">
+		<img src="/about/baoxianjun/baoxianjun.png" alt="BAO Xianjun" class="img-circle" >
+		<div class="author-name"> BAO Xianjun</div>
+	</div> 
+</div>
+{{% /col %}}
+
+{{% col 2 %}}
+<div class="row author-list">
+	<div class="col-xs-6 col-sm-3 col-md-8 col-lg-8">
+		<img src="/about/ouyanliujuan/ouyangliujuan.png" alt="OUYANG Liujuan" class="img-circle" >
+		<div class="author-name"> OUYANG Liujuan</div>
+	</div> 
+</div>
+{{% /col %}}
+
+{{% col 2 %}}
+<div class="row author-list">
+	<div class="col-xs-6 col-sm-3 col-md-8 col-lg-8">
+		<img src="/about/mobingyang/mobingyang.png" alt="MO Bingyang" class="img-circle" >
+		<div class="author-name"> MO Bingyang</div>
+	</div> 
+</div>
+{{% /col %}}
+
+{{< /row >}}
+
+<!-- new col-->
+{{< row >}}
+{{% col 6 %}}
+
+##### <i class="fa-solid fa-school"></i> Undergraduates
+{{% /col %}}
+{{< /row >}}
+
+{{< row "featurette" >}}
+
+
+{{% col 2 %}}
+<div class="row author-list">
+	<div class="col-xs-6 col-sm-3 col-md-8 col-lg-8">
+			<img src="/about/liyunhao/liyunhao.png" alt="LI Yunhao" class="img-circle" >
+			<div class="author-name"> LI Yunhao</div>
+	</div> 
+</div>
+{{% /col %}}
+
+{{% col 2 %}}
+<div class="row author-list">
+	<div class="col-xs-6 col-sm-3 col-md-8 col-lg-8">
+		<img src="/about/meiqiang/meiqiang.png" alt="MEI Qiang" class="img-circle" >
+		<div class="author-name"> MEI Qiang</div>
+	</div> 
+</div>
+{{% /col %}}
+
+
+
+{{% col 2 %}}
+<div class="row author-list">
+	<div class="col-xs-6 col-sm-3 col-md-8 col-lg-8">
+			<img src="/about/wangyue/wangyue.png" alt="WANG Yue" class="img-circle" >
+			<div class="author-name"> WANG Yue</div>
+	</div> 
+</div>
+{{% /col %}}
+
+
+{{% col 2 %}}
+<div class="row author-list">
+	<div class="col-xs-6 col-sm-3 col-md-8 col-lg-8">
+			<img src="/about/dengyue/dengyue.png" alt="DENG Yue" class="img-circle" >
+			<div class="author-name"> DENG Yue</div>
+	</div> 
+</div>
+{{% /col %}}
+
+
+{{% col 2 %}}
+<div class="row author-list">
+	<div class="col-xs-6 col-sm-3 col-md-8 col-lg-8">
+		<img src="/about/raojingzhi/raojingzhi.png" alt="RAO Jingzhi" class="img-circle" >
+		<div class="author-name"> RAO Jingzhi</div>
+	</div> 
+</div>
+{{% /col %}}
+
+{{< /row >}}
+
+<!-- new col-->
+{{< row >}}
+{{% col 6 %}}
+
+
+{{% /col %}}
+{{< /row >}}
+
+{{< row "featurette" >}}
+
+
+{{% col 2 %}}
+<div class="row author-list">
+	<div class="col-xs-6 col-sm-3 col-md-8 col-lg-8">
+		<img src="/about/wangtingrui/wangtingrui.png" alt="WANG Tingrui" class="img-circle" >
+		<div class="author-name"> WANG Tingrui</div>
+	</div> 
+</div>
+{{% /col %}}
+
+{{% col 2 %}}
+<div class="row author-list">
+	<div class="col-xs-6 col-sm-3 col-md-8 col-lg-8">
+			<img src="/about/liugaofeng/liugaofeng.png" alt="LIU Gaofeng" class="img-circle" >
+			<div class="author-name"> LIU Gaofeng</div>
+	</div> 
+</div>
+{{% /col %}}
+
+{{% col 2 %}}
+<div class="row author-list">
+	<div class="col-xs-6 col-sm-3 col-md-8 col-lg-8">
+			<img src="/about/lizeyu/lizeyu.png" alt="LI Zeyu" class="img-circle" >
+			<div class="author-name"> LI Zeyu</div>
+	</div> 
+</div>
+{{% /col %}}
+
+
+{{% col 2 %}}
+<div class="row author-list">
+	<div class="col-xs-6 col-sm-3 col-md-8 col-lg-8">
+			<img src="/about/liuxinran/liuxinran.png" alt="LIU Xinran" class="img-circle" >
+			<div class="author-name"> LIU Xinran</div>
+	</div> 
+</div>
+{{% /col %}}
+
+
+{{< /row >}}
+
+<!-- new col-->
+{{< row >}}
+{{% col 6 %}}
+
+
+##### <i class="fa-solid fa-user-graduate"></i> Alumni
+{{% /col %}}
+{{< /row >}}
+
+{{< row "featurette" >}}
+
+{{% col 2 %}}
+<div class="row author-list">
+	<div class="col-xs-6 col-sm-3 col-md-8 col-lg-8">
+		<img src="/about/zhangzhao/zhangzhao.png" alt="ZHANG Zhao" class="img-circle" >
+		<div class="author-name"> ZHANG Zhao  <br>PhD student, ECUT</div>
+	</div> 
+</div>
+{{% /col %}}
+
+{{% col 2 %}}
+<div class="row author-list">
+	<div class="col-xs-6 col-sm-3 col-md-8 col-lg-8">
+		<img src="/about/wangziheng/wangziheng.png" alt="WANG Ziheng" class="img-circle" >
+		<div class="author-name"> WANG Ziheng <br>Civil servant</div>
+	</div> 
+</div>
+{{% /col %}}
+
+
+{{% col 2 %}}
+<div class="row author-list">
+	<div class="col-xs-6 col-sm-3 col-md-8 col-lg-8">
+		<img src="/about/pengxin/pengxin.png" alt="PENG Xin" class="img-circle" >
+		<div class="author-name"> PENG Xin <br>Working abroad<br> </div>
+	</div> 
+</div>
+{{% /col %}}
+
+{{% col 2 %}}
+<div class="row author-list">
+	<div class="col-xs-6 col-sm-3 col-md-8 col-lg-8">
+		<a href="https://liang.geovbox.com" >
+			<img src="/about/zouzongliang/zouzongliang.png" alt="ZOU Zongliang" class="img-circle" >
+			<div class="author-name"> ZOU Zongliang  <br>MSc student, CUG (Wuhan)</div>
+		</a>
+	</div> 
+</div>
+{{% /col %}}
+
+{{% col 2 %}}
+<div class="row author-list">
+	<div class="col-xs-6 col-sm-3 col-md-8 col-lg-8">
+		<a href="https://jun.geovbox.com" >
+			<img src="/about/zhongjun/zhongjun.png" alt="ZHONG Jun" class="img-circle" >
+			<div class="author-name"> ZHONG Jun <br>MSc student, Nanjing Normal Univ.</div>
+		</a>
+	</div> 
+</div>
+{{% /col %}}
+
+{{% col 2 %}}
+<div class="row author-list">
+	<div class="col-xs-6 col-sm-3 col-md-8 col-lg-8">
+		<img src="/about/huanghaozhuo/huanghaozhuo.png" alt="HUANG Haozhuo" class="img-circle" >
+		<div class="author-name"> HUANG Haozhuo <br>MSc student, CUG (Beijing)</div>
+	</div> 
+</div>
+{{% /col %}}
+
+{{% col 2 %}}
+<div class="row author-list">
+	<div class="col-xs-6 col-sm-3 col-md-8 col-lg-8">
+		<img src="/about/yeqiyang/yeqiyang.png" alt="YE Qiyang" class="img-circle" >
+		<div class="author-name"> YE Qiyang <br>State-owned enterprise </div>
+	</div> 
+</div>
+{{% /col %}}
+
+{{< /row >}}
+
+---
 
 #### <i class="fa-solid fa-heart"></i> Acknowledgement
 {{% row %}}
@@ -104,7 +398,7 @@ LIN Chuan (Nanjing University)
 {{% /col %}}
 
 {{% col "col-md-6" %}}
-TONG HengMao (Chain University of Petroleum)
+TONG HengMao (China University of Petroleum, Beijing)
 {{% /col %}}
 
 {{% col "col-md-6" %}}
@@ -124,15 +418,15 @@ WANG Wei (Nanjing University)
 {{% /col %}}
 
 {{% col "col-md-6" %}}
-[WU Zhunyun](/about/wuzhenyun/) (East China University of Technology)
+[WU ZhenYun](/about/wuzhenyun/) (East China University of Technology)
 {{% /col %}}
 
 {{% col "col-md-6" %}}
-XU KunZe (Chain University of Petroleum)
+XIAO KunZe (China University of Petroleum, Beijing)
 {{% /col %}}
 
 {{% col "col-md-6" %}}
-XU WenJiao (Nanjing University)
+XU WenQiao (Nanjing University)
 {{% /col %}}
 
 {{% col "col-md-6" %}}

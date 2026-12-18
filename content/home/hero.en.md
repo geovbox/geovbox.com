@@ -47,6 +47,8 @@ subtitle = ""
  css_class = ""
 +++
 
+[All news](https://geovbox.com/en/blog/) | [Latest manual](https://doc.geovbox.com/latest/) | [Gallery](https://doc.geovbox.com/latest/gallery/) | [Published papers](https://doc.geovbox.com/latest/papers/) 
+
 {{% row "featurette" %}}
 {{% col "col-md-4" %}}
 
@@ -69,7 +71,7 @@ subtitle = ""
 
 {{< figure src="https://geovbox.com/blog/20201102/all_0000260000_ini.jpg" title=""  width="200px" >}}
 
-[Extensional, growth, fault‐propagation folds ](https://geovbox.com/blog/20201102/)
+[Discrete element modeling of extensional, growth, fault-propagation folds (Basin Research)](https://geovbox.com/en/blog/20201102/)
 
 {{%/ col %}}
 

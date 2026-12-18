@@ -15,7 +15,7 @@ slug: 20220901
 ---
 
 
-**Download：**
+**Download: **
 
 - [Li Changsheng, Yin Hongwei, Xu Wenqiao, Wu Zhenyun, Guan Shuwei, Jia Dong, Ren Rong. Quantitative analysis and simulation of compaction structures based on discrete element method [J]. Geotectonica et Metallogenia, 2022, 46(04): 645-661.](https://doi.org/10.16539/j.ddgzyckx.2022.04.001) 
 - The corresponding ZDEM script is provided later in the text.
@@ -28,7 +28,7 @@ Quantitative Analysis and Simulation of Compressional Tectonics Based on Discret
 
 #### Authors
 
-Changsheng Li<sup>1,2,3,4</sup>, Hongwei Yin<sup>3\*</sup>, Wenqiao Xu<sup>3</sup>, Zhenyun Wu<sup>1, 2</sup>, 
+Changsheng Li<sup>1,2,3,4</sup>, Hongwei Yin<sup>3\*</sup>, Wenqiao Xu<sup>3</sup>, Zhenyun Wu<sup>1, 2</sup>,
 Shuwei Guan<sup>4</sup>, Dong Jia<sup>3</sup>, Rong Ren<sup>4</sup>
 
 1. State Key Laboratory of Nuclear Resources and Environment, East China University of Technology, Nanchang, China 

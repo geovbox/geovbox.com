@@ -12,7 +12,7 @@ slug: 20200521
 
 ### Course Playback
 
-- geovbox@Bilibili　https://www.bilibili.com/video/BV1st4y1C7b5?p=1
+- geovbox@Bilibili https://www.bilibili.com/video/BV1st4y1C7b5?p=1
 
 ### Tencent Meeting (Ended)
 
@@ -29,7 +29,7 @@ slug: 20200521
   1. The significance of tectonic simulation
   2. Physical simulation of tectonics
   3. Principles of discrete elements
-- This course is recommended by experts Guanshuwei from the Research Institute of Petroleum Exploration and Development, China Petroleum, and Professor He Dengfa from the School of Energy at China University of Geosciences (Beijing), comprising three sessions: 
+- This course is recommended by experts Guanshuwei from the Research Institute of Petroleum Exploration and Development, China Petroleum, and Professor He Dengfa from the School of Energy at China University of Geosciences (Beijing), comprising three sessions:
   - Session 1 Theory: Tectonic Simulation and Discrete Elements (Week 1)
   - Session 2 Software: Introduction to VBOX and Operation Demonstration (Week 2)
   - Session 3 Application: Tectonic Simulation Based on Discrete Elements (Week 3)

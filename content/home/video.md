@@ -55,7 +55,7 @@ subtitle = ""
 <div class="text-left">
 	<a href="https://www.bilibili.com/video/BV1qq4y177Ni/" class="btn btn-primary" role="button" style="color: white;">宣传片</a>
 	<a href="https://www.bilibili.com/video/av91259173/" class="btn btn-primary" role="button" style="color: white;">视频教程</a>
-	<a href="/blog/video-totorial-publish/" class="btn btn-default" role="button">详细介绍</a>
+	<a href="/blog/video-tutorial-publish/" class="btn btn-default" role="button">详细介绍</a>
 </div>
 {{%/ row %}}
 

@@ -10,11 +10,11 @@ images:
 slug: CGU2017
 ---
 
-> Location：Beijing  
-> Time：**2017**  
-> Topic：Effects of Detachment Layer Strength on Compressional Structures: Insights from Discrete Element Numerical Modeling  
-> Download：[posters](Li Changsheng 2017 The Influence of Detachment Zone Strength on Contractional Tectonics-A Discrete Element Modeling Approach-CGU posters.pdf)
-> [Thesis](Li Changsheng 2017 The Influence of Detachment Layer Strength on Compressional Structures-A Discrete Element Numerical Simulation Study-CGU thesis.pdf)
+> Location: Beijing  
+> Time: **2017**  
+> Topic: Effects of Detachment Layer Strength on Compressional Structures: Insights from Discrete Element Numerical Modeling  
+> Download: [posters](李长圣2017滑脱层强度对挤压构造的影响-离散元数值模拟-CGU海报.pdf)
+> [Thesis](李长圣2017滑脱层强度对挤压构造的影响-离散元数值模拟-CGU论文.pdf)
 > [CNKI link](http://t.cn/EX34QrW)
 
 
@@ -24,7 +24,7 @@ Our team presented the research **The Influence of Detachment Zone Strength on C
 
 {{< figure src="init.jpg" title="Initial model"  >}}
 
-{{< figure src="overview.jpg" title="When the extrusion capacity is 10km，Tectonic deformation and strain"  >}}
+{{< figure src="overview.jpg" title="When the extrusion capacity is 10km, Tectonic deformation and strain"  >}}
 
 
 

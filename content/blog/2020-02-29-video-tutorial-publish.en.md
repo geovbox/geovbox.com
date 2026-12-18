@@ -7,7 +7,7 @@ categories:
     - News
 authors:
     - Changsheng Li
-slug: video-totorial-publish
+slug: video-tutorial-publish
 ---
 
 After nearly half a month of meticulous production (2020/02/18–2020/02/29), the beginner's video tutorial for ZDEM is finally online today!
@@ -15,9 +15,7 @@ After nearly half a month of meticulous production (2020/02/18–2020/02/29), th
 This video tutorial is approximately 2 hours long and is designed for users with no prior experience. Upon completing the tutorial, you will be able to use VBOX for structural numerical simulations.
 The VBOX command scripts follow the standards of the particle discrete element numerical simulation software *PFC4.0*, allowing PFC4.0 users to get started directly without additional learning.
 
-> The video tutorial is published on **geovbox@Bilibili**. For details, see [Beginner's Tutorial on Discrete Element Numerical Simulation Software ZDEM (DEM)](https://www.bilibili.com/video/av91259173/).。
-
-### Tutorial Contents
+> The video tutorial is published on **geovbox@Bilibili**. For details, see [Beginner's Tutorial on Discrete Element Numerical Simulation Software ZDEM (DEM)](https://www.bilibili.com/video/av91259173/).. ### Tutorial Contents
 
 1. Principles of Discrete Element Method & Introduction to VBOX (Subtitles:Changsheng  Li )
 2. Learning Methods for VBOX (Subtitles: Changsheng  Li )
@@ -35,7 +33,7 @@ The VBOX command scripts follow the standards of the particle discrete element n
 
 ## Acknowledgments
 
-Wenqiao Xu　[Zhenyun Wu](/about/wuzhenyun)　Yanjie Feng　Qiyang Ye　Fuyuan Wang　Chenjie Bi　Li Wang　Dawa Ciren
+Wenqiao Xu [Zhenyun Wu](/about/wuzhenyun) Yanjie Feng Qiyang Ye Fuyuan Wang Chenjie Bi Li Wang Dawa Ciren
 
 
 

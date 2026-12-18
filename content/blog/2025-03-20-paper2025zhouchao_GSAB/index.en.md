@@ -1,5 +1,5 @@
 ---
-title: Discrete element modeling of the structural vergence beneath intermediate décollements:Implications for along-strike variations in the Zagros Simply Folded Belt. GSA Bulletin（GSA Bulletin）
+title: Discrete element modeling of the structural vergence beneath intermediate décollements:Implications for along-strike variations in the Zagros Simply Folded Belt. GSA Bulletin (GSA Bulletin)
 date: 2025-03-20
 categories:
     - article
@@ -11,14 +11,14 @@ slug: 20250320
 share: true
 links:
   - icon_pack: ai
-    icon: 
+    icon:
     name: download paper
     url: 'https://doi.org/10.1130/B37988.1'
 ---
 
 In a thrust wedge or fold-thrust belt, it is generally believed that a single detachment layer controls the structural vergence of the thrust system directly above it. However, this prevailing view fails to explain the widespread occurrence of completely different structural vergences (including forethrusting, doubly vergent thrusting, and backthrusting) above the basement detachment layer (the Hormuz Salt) along the strike of the Zagros Simply Folded Belt (Figure 1). Moreover, although the influence of intermediate detachment layers on the structural style of the Zagros Simply Folded Belt has been widely recognized, the mechanism by which they affect the structural vergence of the underlying thrust system remains unclear.
 
-To address this scientific issue, Professor Jiankun He and his team, including Ph.D. student Chao Zhou, Associate Researcher Weimin Wang, and Senior Engineer Xinguo Wang from the Institute of Tibetan Plateau Research, Chinese Academy of Sciences, collaborated with Dr. Hao Su from the School of Earth and Space Sciences, University of Science and Technology of China; Dr. Jonas B. Ruh from the Institute of Marine Sciences, Spanish National Research Council (CSIC); and Associate Researchers Xun Wang and Zhengyang Pan from the Institute of Earthquake Forecasting, China Earthquake Administration. Supported by the National Natural Science Foundation of China (Grant No. 42120104004) and the “Second Tibetan Plateau Scientific Expedition and Research Program” (Grant No. 2019QZKK0708), they conducted discrete element numerical simulations using the ZDEM software (Changsheng Li, 2019) and performed stress-strain analysis (Morgan, 2015) to systematically investigate the influence of intermediate detachment layers on the structural vergence of the underlying thrust system.
+To address this scientific issue, Professor Jiankun He and his team, including Ph.D. student Chao Zhou, Associate Researcher Weimin Wang, and Senior Engineer Xinguo Wang from the Institute of Tibetan Plateau Research, Chinese Academy of Sciences, collaborated with Dr. Hao Su from the School of Earth and Space Sciences, University of Science and Technology of China; Dr. Jonas B. Ruh from the Institute of Marine Sciences, Spanish National Research Council (CSIC); and Associate Researchers Xun Wang and Zhengyang Pan from the Institute of Earthquake Forecasting, China Earthquake Administration. Supported by the National Natural Science Foundation of China (Grant No. 42120104004) and the "Second Tibetan Plateau Scientific Expedition and Research Program" (Grant No. 2019QZKK0708), they conducted discrete element numerical simulations using the ZDEM software (Changsheng Li, 2019) and performed stress-strain analysis (Morgan, 2015) to systematically investigate the influence of intermediate detachment layers on the structural vergence of the underlying thrust system.
 
 **Discrete Element Numerical Simulation Results Show:**
 
@@ -30,11 +30,11 @@ To address this scientific issue, Professor Jiankun He and his team, including P
 
 [Zhou, C., He, J., Su, H., Ruh, J.B., Wang, X., Wang, W., Wang, X., Pan, Z. (2025). Discrete element modeling of the structural vergence beneath intermediate décollements: Implications for along-strike variations in the Zagros Simply Folded Belt. GSA Bulletin. https://doi.org/10.1130/B37988.1 [IF2024 = 3.9]](https://doi.org/10.1130/B37988.1)
 
-#### 题目
+#### Title
 
 Discrete element modeling of the structural vergence beneath intermediate décollements: Implications for along-strike variations in the Zagros Simply Folded Belt
 
-#### 作者
+#### Authors
 Chao Zhou<sup>1,2</sup>, Jiankun He<sup>1,2</sup>, Hao Su<sup>3</sup>, Jonas B. Ruh<sup>4</sup>, Xun Wang<sup>5</sup>, Weimin Wang<sup>1</sup>, Xinguo Wang<sup>1</sup>, Zhengyang Pan<sup>5</sup>
 
 1. State Key Laboratory of Tibetan Plateau Earth System, Environment and Resources (TPESER), Institute of Tibetan Plateau Research, Chinese Academy of Sciences, Beijing 100101, China
@@ -46,7 +46,7 @@ Chao Zhou<sup>1,2</sup>, Jiankun He<sup>1,2</sup>, Hao Su<sup>3</sup>, Jonas B. 
 - Correspondence to: Jiankun He (jkhe@itpcas.ac.cn)    Hao Su (suhao1226@ustc.edu.cn)
 
 
-#### 摘要
+#### Abstract
 In thrust wedges with multiple weak layers, individual décollements are generally thought to control only the structural vergence of the thrust systems directly above them. However, along the strike of the Zagros Simply Folded Belt, the structures above a common basal décollement at the Hormuz salt layer exhibit different vergence, including forward-, doubly-, and backward-vergent thrust wedges. Despite the importance of intermediate décollements for determining structural styles in the Zagros Simply Folded Belt, their effects on the structural vergence of the thrust system beneath them remain poorly understood. To address this issue, we conducted systematic experiments using discrete element models with a basal décollement on top of the basement and an intermediate décollement within the overlying strata. By varying the strength, thickness, and depth of the intermediate décollement, we successfully reproduced all types of thrust wedges (i.e., forward-, doubly-, and backward-vergent) in the thrust system beneath it. This suggests that intermediate décollements can determine the vergence of the thrust wedges beneath them. Moreover, our results reveal that specific combinations of intermediate décollement properties and shortening rates are crucial for the development of a backward-vergent thrust wedge in the thrust system beneath the intermediate décollement. This provides an alternative mechanism for the formation of such wedges. Together with geological and geophysical observations, we propose that intermediate décollements are responsible for along-strike vergence variations in the Zagros Simply Folded Belt. Thus, the interactions between thrust systems at various scales should be emphasized.
 
 <h5> </h5>

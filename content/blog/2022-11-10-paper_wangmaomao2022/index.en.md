@@ -15,7 +15,7 @@ images:
 slug: 20221110
 ---
 
-> **Download the VBOX (ZDEM) experiment scripts in this article.：**
+> **Download the VBOX (ZDEM) experiment scripts in this article.: **
 > The code for our DEM experiments can be obtained from Open Science Framework (Model I-1, no surface processes, https://osf.io/tz2qg; > Model I-2, with surface processes, https://osf.io/pa9sy).
 
 <div id="refer-wang2022"></div>

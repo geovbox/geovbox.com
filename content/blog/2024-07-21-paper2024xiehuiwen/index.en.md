@@ -14,9 +14,7 @@ images:
 slug: 20240721
 ---
 
-Based on the latest three-dimensional seismic data and discrete element numerical simulation methods, this paper conducts detailed geological modeling of the area, simulates its formation and evolution process, and discusses the controlling factors of differential deformation[(Xie et al.,2024)](#refer-xie2024)。
-
-<div id="refer-xie2024"></div>
+Based on the latest three-dimensional seismic data and discrete element numerical simulation methods, this paper conducts detailed geological modeling of the area, simulates its formation and evolution process, and discusses the controlling factors of differential deformation[(Xie et al.,2024)](#refer-xie2024). <div id="refer-xie2024"></div>
 
 [Huiwen Xie,Long Chen,Chao Wu,et al.Differential Structural Deformation and Numerical Simulation Analysis in the Awate-Boz Depression, Western Kuqa Depression[J].Geological Science,**2024**,59(04):1082-1097.](https://kns.cnki.net/kcms2/article/abstract?v=FqYZq-Q0wRRi7fujE_AssCVWBhqBabl2gCjhDlt1XjI-6be3UEAzT2tcDeae4pkOKJikbgxn9E-qfBj5-qjXNH1Hil3nmR9P6ksIWGhiutp9glhU8uTMTTSqt4EbtJV1nF-6VbTOwRqBZvsXVKxEGvnQW-Ol-Ouw&uniplatform=NZKPT)
 
@@ -25,7 +23,7 @@ Based on the latest three-dimensional seismic data and discrete element numerica
 Differential Structural Deformation and Numerical Simulation Analysis in the Awate-Boz Depression, Western Kuqa Depression
 
 #### Authors
-Huiwen Xie<sup>1</sup>，Long Chen<sup>2,3</sup>，Chao Wu<sup>1</sup>，Hanlin Chen<sup>2,3</sup>，Chenglong Gu<sup>1</sup>，Xiaogan Cheng<sup>2,3</sup>
+Huiwen Xie<sup>1</sup>, Long Chen<sup>2,3</sup>, Chao Wu<sup>1</sup>, Hanlin Chen<sup>2,3</sup>, Chenglong Gu<sup>1</sup>, Xiaogan Cheng<sup>2,3</sup>
 
 1. Tarim Oilfield Company, PetroChina
 2. School of Earth Sciences, Zhejiang University

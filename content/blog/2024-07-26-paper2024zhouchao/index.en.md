@@ -19,15 +19,13 @@ The classical Coulomb critical wedge theory is the fundamental theory for explai
 
 To address the above issues, Dr. Jiankun He, a researcher at the Institute of Tibetan Plateau Research, Chinese Academy of Sciences, and his team, including doctoral student Zhou Chao, Associate Researcher Wang Weimin, Senior Engineer Wang Xinguo, doctoral students Zhao Youjia and Jiang Yong, collaborated with Dr. Hao Su from the School of Earth and Space Sciences, University of Science and Technology of China. Supported by the National Natural Science Foundation of China (Nos. 42120104004, 42174112) and the "Second Tibetan Plateau Comprehensive Scientific Expedition and Research Program" (No. 2019QZKK0707), they used ZDEM (Li Changsheng, 2019) to conduct discrete element numerical simulation experiments and perform stress-strain analysis (Morgan, 2015), exploring the relationship between distal pre-existing faults, basal décollement, and early distal deformation propagation.
 
-**Discrete element numerical simulation experiments show：**
+**Discrete element numerical simulation experiments show: **
 
 1. The presence of pre-existing faults is a necessary condition for the occurrence of early distal deformation;
 2. Whether distal pre-existing faults deform early depends on the strength of the basal décollement and is independent of the model width; a strong basal décollement cannot activate distal pre-existing faults, whereas a weak basal décollement can cause them to deform early;
 3. In the case of a weak basal décollement, a slower shortening rate not only facilitates greater shortening absorption by the distal pre-existing fault at the early stage, but also results in a more pronounced deviation from the sequentially-forward deformation propagation.
 
-These findings demonstrate that **the preferential deformation of distal pre-existing faults is mechanically controlled by a weak basal décollement layer**.Combining geological and geophysical observations, we suggest that the **early deformations observed in the northern Tibetan and Iranian Plateaus shortly after the collision of the Arabian and Indian plates with the Eurasian plate are likely the result of the preferential reactivation of pre-existing faults (weak zones) under the influence of a weak lower crust**[(Zhou et al., 2024)](#refer-zhou2024)。
-
-<div id="refer-zhou2024"></div>
+These findings demonstrate that **the preferential deformation of distal pre-existing faults is mechanically controlled by a weak basal décollement layer**.Combining geological and geophysical observations, we suggest that the **early deformations observed in the northern Tibetan and Iranian Plateaus shortly after the collision of the Arabian and Indian plates with the Eurasian plate are likely the result of the preferential reactivation of pre-existing faults (weak zones) under the influence of a weak lower crust**[(Zhou et al., 2024)](#refer-zhou2024). <div id="refer-zhou2024"></div>
 
 [Zhou, C., He, J., Su, H., Wang, W., Wang, X., Zhao, Y., Jiang, Y. (2024). Discrete element modeling of distal deformation propagation in thrust wedge and Implications for early deformation on Northern Tibetan and Iranian Plateaus. Journal of Structural Geology, 184, 105150. [IF2023 = 3.1]](https://doi.org/10.1016/j.jsg.2024.105150)
 
@@ -83,11 +81,11 @@ result of the reactivation of pre-existing faults due to the existence of weak l
 <center><h5>Figure 10. Results of Model 7. (a-e) Sequential results with distortional strains superimposed on the deformed particles. (f-j) Sequential results of volumetric strains.</h5></center>
 
 #### Acknowledgements
-The software used for the simulation experiments was ZDEM (https://geovbox.com/en/), a discrete element numerical simulation software developed by Dr. Chang-Sheng Li. We thank Julia Morgan at Rice University for providing her discrete element code (RICEBAL v5.4) and post-processing scripts and algorithms, which have been used to process and display the model outputs presented in our modeling. We acknowledge Beijing PARATERA Tech CO., Ltd. for providing HPC resources that have contributed to the research results reported in this paper (https://paratera.com/). This paper benefited significantly from the thorough and constructive comments and suggestions by two anonymous reviewers, and Editor Dr. Jianhua Li. This work was jointly supported by the Natural Science Foundation of China (No. 42120104004 and 42174112), and the Second Tibetan Plateau Scientific Expedition and Research Program (No. 2019QZKK0708).
+The software used for the simulation experiments was ZDEM (<https://geovbox.com/en/>), a discrete element numerical simulation software developed by Dr. Chang-Sheng Li. We thank Julia Morgan at Rice University for providing her discrete element code (RICEBAL v5.4) and post-processing scripts and algorithms, which have been used to process and display the model outputs presented in our modeling. We acknowledge Beijing PARATERA Tech CO., Ltd. for providing HPC resources that have contributed to the research results reported in this paper (https://paratera.com/). This paper benefited significantly from the thorough and constructive comments and suggestions by two anonymous reviewers, and Editor Dr. Jianhua Li. This work was jointly supported by the Natural Science Foundation of China (No. 42120104004 and 42174112), and the Second Tibetan Plateau Scientific Expedition and Research Program (No. 2019QZKK0708).
 
 
 ### References
-Due to space limitations, please refer to the detailed references in：Zhou, C., He, J., Su, H., Wang, W., Wang, X., Zhao, Y., Jiang, Y. 2024. Discrete element modeling of distal deformation propagation in thrust wedge and Implications for early deformation on Northern Tibetan and Iranian Plateaus. Journal of Structural Geology, 184, 105150. https://doi.org/10.1016/j.jsg.2024.105150.
+Due to space limitations, please refer to the detailed references in: Zhou, C., He, J., Su, H., Wang, W., Wang, X., Zhao, Y., Jiang, Y. 2024. Discrete element modeling of distal deformation propagation in thrust wedge and Implications for early deformation on Northern Tibetan and Iranian Plateaus. Journal of Structural Geology, 184, 105150. https://doi.org/10.1016/j.jsg.2024.105150.
 
 ### Appendix (Experimental Procedure)
 

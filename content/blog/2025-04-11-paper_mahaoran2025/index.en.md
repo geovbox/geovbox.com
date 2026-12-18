@@ -17,12 +17,12 @@ slug: 20250409
 share: true
 links:
   - icon_pack: ai
-    icon: 
+    icon:
     name: download Paper
     url: 'https://doi.org/10.1029/2024TC008617'
 ---
 
-> **VBOX(ZDEM) script download：**
+> **VBOX(ZDEM) script download: **
 > The code for our DEM experiments can be obtained from Open Science Framework [https://osf.io/9hn74/](https://osf.io/9hn74/).
 
 Ma, H., & Wang, M. (2025). Structural control of induced seismicity in the Weiyuan anticline, southwestern Sichuan foreland thrust belt, China. Tectonics, 44, e2024TC008617. [https://doi.org/10.1029/2024TC008617](https://doi.org/10.1029/2024TC008617)
@@ -45,7 +45,7 @@ extensive thrust faults. 3‐D structural modeling showed that M > 4 induced ear
 <h5> </h5>
 
 {{< figure src="Figure1.jpg" title="" width="600px" >}}
-<h5> Figure 1. Topography map of the Longmen Shan and Sichuan Basin with major faults and cities. The red line indicates the location of seismic reflection profile PQ-92 in Fig. 5. The white pentagrams represent the MS 5.4 Weiyuan, MS 6.0 Luxian, MS 6.0 and 5.3 Changning respectively. The seismicity records from 1970 to 2014, and 2014 to 2020 are distinguished with grey and yellow circles, respectively. The earthquake data were obtained from the China Earthquake Networks Center, http://www.ceic.ac.cn/history in Chinese. 
+<h5> Figure 1. Topography map of the Longmen Shan and Sichuan Basin with major faults and cities. The red line indicates the location of seismic reflection profile PQ-92 in Fig. 5. The white pentagrams represent the MS 5.4 Weiyuan, MS 6.0 Luxian, MS 6.0 and 5.3 Changning respectively. The seismicity records from 1970 to 2014, and 2014 to 2020 are distinguished with grey and yellow circles, respectively. The earthquake data were obtained from the China Earthquake Networks Center, http://www.ceic.ac.cn/history in Chinese.
  </h5>
 
 {{< figure src="Figure5.jpg" title="" width="600px" >}}
@@ -72,13 +72,13 @@ extensive thrust faults. 3‐D structural modeling showed that M > 4 induced ear
 ### Conclusions
 
 Combined with structural interpretation, DEM simulations, and 3-D modeling, this study revealed the structure, kinematics, and mechanical evolution of a preexisting basement-involved structural wedge beneath the Weiyuan anticline and multiple detachments of the sedimentary cover in the southwestern Sichuan foreland fold-and-thrust belt, China, and discussed their influences on induced seismicity. Based on our study results, the following conclusions were drawn:
-(1)The Weiyuan anticline is formed by a preexisting basement-involved contractional wedge consisting of a basal thrust ramp and a back thrust fault. East of the Weiyuan limb, the fault slip continued to propagate along the Cambrian detachment, contributing to the development of extensive low-displacement thrusts that cut through the Silurian shale detachment. 
-(2) The earthquakes induced in the Weiyuan block were primarily controlled by preexisting compressional basement-involved thrust structures and multi-level detachments in the sedimentary cover. The largest induced earthquake (2019 ML 5.2 event), along with other M > 4 earthquakes, occurred on BT within the basement-involved wedge structure. 
+(1)The Weiyuan anticline is formed by a preexisting basement-involved contractional wedge consisting of a basal thrust ramp and a back thrust fault. East of the Weiyuan limb, the fault slip continued to propagate along the Cambrian detachment, contributing to the development of extensive low-displacement thrusts that cut through the Silurian shale detachment.
+(2) The earthquakes induced in the Weiyuan block were primarily controlled by preexisting compressional basement-involved thrust structures and multi-level detachments in the sedimentary cover. The largest induced earthquake (2019 ML 5.2 event), along with other M > 4 earthquakes, occurred on BT within the basement-involved wedge structure.
 (3) In the sedimentary cover, induced earthquakes (M < 4) primarily occurred between the Silurian shale and the middle–upper Cambrian shale detachments. Densely developed thrust faults connect the high-pore-pressure Silurian shale with Cambrian shale detachment, promoting the downward diffusion of pore pressure, which enhances the occurrence of induced earthquakes.
 
 #### Acknowledgments
 
-We thank Editor‐in‐Chief Taylor Schildgen, Associate Editor Judith Hubbard, reviewer Andreas Plesch, and one anonymous reviewer for their comments and suggestions.This research was supported by the National Natural Science Foundation of China (42172232 and 41702202) and National Key R&D Program of China (2021YFC3000604). Numerical simulations were performed on the discrete element modeling software VBOX (www.geovbox.com/en). The authors thank Prof. Julia Morgan from Rice University for generously sharing her discrete element code (RICEBAL v5.4) and post-processing scripts and algorithms, which have been used to process and display the model outputs presented in our modeling. The numerical simulation of this study is performed on the computing facilities in the High-Performance Computing Center (HPCC) of Nanjing University. 
+We thank Editor‐in‐Chief Taylor Schildgen, Associate Editor Judith Hubbard, reviewer Andreas Plesch, and one anonymous reviewer for their comments and suggestions.This research was supported by the National Natural Science Foundation of China (42172232 and 41702202) and National Key R&D Program of China (2021YFC3000604). Numerical simulations were performed on the discrete element modeling software VBOX (www.geovbox.com/en). The authors thank Prof. Julia Morgan from Rice University for generously sharing her discrete element code (RICEBAL v5.4) and post-processing scripts and algorithms, which have been used to process and display the model outputs presented in our modeling. The numerical simulation of this study is performed on the computing facilities in the High-Performance Computing Center (HPCC) of Nanjing University.
 
 ### Data Availability Statement
 We used VBOX version 2.1 ( [Li et al., 2021](#refer-Li2021) ; https://geovbox.com/en/) for the discrete-element method (DEM) numerical simulations. The web site https://geovbox.com/en/ provides manual and tutorial, examples, and references for VBOX version 2.1. The code for our DEM experiments can be obtained from Open Science Framework (https://osf.io/9hn74/). The relocated seismicity data used in this study is provided by [Zi et al. (2023)](#refer-Zi2023). The seismic reflection data, drilling wells, and structural maps were provided courtesy of the Southwest Oil and Gas Field Company, PetroChina. They cannot be released to the public. 3D models after time to depth conversion, including Middle-Upper Cambrian detachment, Lower Silurian detachment, and main faults, can also be obtained from Open Science Framework (https://osf.io/9hn74/).
@@ -86,12 +86,12 @@ We used VBOX version 2.1 ( [Li et al., 2021](#refer-Li2021) ; https://geovbox.co
 #### References
 
 <div id="refer-Li2021"></div>
-Li, C., Yin, H., Wu, C., Zhang, Y., Zhang, J., Wu, Z., et al. (2021). Calibration of the Discrete Element Method and Modeling of Shortening Experiments . Frontiers in Earth Science, 9(May),1–12. 
+Li, C., Yin, H., Wu, C., Zhang, Y., Zhang, J., Wu, Z., et al. (2021). Calibration of the Discrete Element Method and Modeling of Shortening Experiments . Frontiers in Earth Science, 9(May),1–12.
 
 [https://doi.org/10.3389/feart.2021.636512](https://doi.org/10.3389/feart.2021.636512)
 
 <div id="refer-Zi2023"></div>
-Zi, J., Yang, H., Su, J., & Chen, L. (2023). Structural constraints of induced earthquakes in the Weiyuan Shale Gas Field revealed by high-resolution body-wave tomography and earthquake relocation [Dataset]. Tectonophysics, 864(June), 230007. 
+Zi, J., Yang, H., Su, J., & Chen, L. (2023). Structural constraints of induced earthquakes in the Weiyuan Shale Gas Field revealed by high-resolution body-wave tomography and earthquake relocation [Dataset]. Tectonophysics, 864(June), 230007.
 
 [https://doi.org/10.1016/j.tecto.2023.230007](https://doi.org/10.1016/j.tecto.2023.230007)
 

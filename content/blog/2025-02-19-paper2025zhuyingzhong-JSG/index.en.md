@@ -11,13 +11,13 @@ slug: 20250219
 share: true
 links:
   - icon_pack: ai
-    icon: 
+    icon:
     name: download paper
     url: 'https://doi.org/10.1016/j.jsg.2025.105372'
 ---
 
 
-[Zhu Y ,Li C ,Jiang X , et al.Differential salt-related structural deformation in the Eastern segment of the Qiulitage fold and thrust belt, Kuqa Foreland Basin: Evidences from seismic interpretation and numerical simulation analysis.Journal of Structural Geology,2025,194105372-105372.](https://doi.org/10.1016/j.jsg.2025.105372)
+[Zhu Y ,Li C ,Jiang X, et al.Differential salt-related structural deformation in the Eastern segment of the Qiulitage fold and thrust belt, Kuqa Foreland Basin: Evidences from seismic interpretation and numerical simulation analysis.Journal of Structural Geology,2025,194105372-105372.](https://doi.org/10.1016/j.jsg.2025.105372)
 
 #### title
 
@@ -25,12 +25,12 @@ Differential salt-related structural deformation in the Eastern segment of the Q
 
 #### authors
 
-Yingzhong,Zhu<sup>a</sup>，Chuanxin,Li<sup>a</sup>,*，Xinyi,Jiang<sup>b</sup>，Yibo,Zhao<sup>a</sup>，Gulifeire,Tulujun<sup>a</sup>，Bencai,Zhang<sup>a</sup>
+Yingzhong,Zhu<sup>a</sup>, Chuanxin,Li<sup>a</sup>,*, Xinyi,Jiang<sup>b</sup>, Yibo,Zhao<sup>a</sup>, Gulifeire,Tulujun<sup>a</sup>, Bencai,Zhang<sup>a</sup>
 
 a, School of Energy Resources, China University of Geosciences (Beijing), Beijing, 100083, China
 b, Key Laboratory of Tectonics and Petroleum Resources of Ministry of Education, China University of Geosciences (Wuhan), Wuhan, 430074, China
 
-*Corresponding author ：E-mail: chuanxin_li@163.com 
+*Corresponding author : E-mail: chuanxin_li@163.com 
 
 <h5> </h5>
 {{< figure src="Figure1.png" title="" width="600px" >}}
@@ -81,5 +81,5 @@ To validate the conclusions from the experimental model, we compared the results
 
 ### references
 
-Zhu Y ,Li C ,Jiang X , et al.Differential salt-related structural deformation in the Eastern segment of the Qiulitage fold and thrust belt, Kuqa Foreland Basin: Evidences from seismic interpretation and numerical simulation analysis[J].Journal of Structural Geology,2025,194105372-105372. https://doi.org/10.1016/j.jsg.2025.105372
+Zhu Y ,Li C ,Jiang X, et al.Differential salt-related structural deformation in the Eastern segment of the Qiulitage fold and thrust belt, Kuqa Foreland Basin: Evidences from seismic interpretation and numerical simulation analysis[J].Journal of Structural Geology,2025,194105372-105372. https://doi.org/10.1016/j.jsg.2025.105372
 

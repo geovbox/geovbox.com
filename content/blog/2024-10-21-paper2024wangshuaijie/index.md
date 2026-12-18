@@ -17,11 +17,11 @@ links:
   - icon_pack: ai
     icon: 
     name: 下载论文
-    url: 'https://doi.org/10.19657/j.geoscience.1000-8527.2024.126'
+    url: 'https://kns.cnki.net/kcms2/article/abstract?v=Kc_NM-iOCEX6JRAH2OmaNHjrs8TRbqyc2sFNE-XxobeLkjSHJhXcleyZalABTfYq-Dq1PcPPA6sVY2fP6E601rtMV4Vy2xCLwI_zu7lLBBo13eSU4rxk4PE6R1ceO8BBSjRwWUGONOyNQEPdAzAhfztcMCEiNzTMCVv6eIUmikoBKIO5FfoChw=='
 ---
 
 
-[王帅杰,颜丹平,周志成,等.基于离散元数值模拟的雪峰山前陆褶皱冲断带齐岳山分界断裂性质与形成过程.现代地质,2025,39(01):18-30.DOI:10.19657/j.geoscience.1000-8527.2024.126.](https://doi.org/10.19657/j.geoscience.1000-8527.2024.126)
+[王帅杰,颜丹平,周志成,等.基于离散元数值模拟的雪峰山前陆褶皱冲断带齐岳山分界断裂性质与形成过程.现代地质,2025,39(01):18-30.DOI:10.19657/j.geoscience.1000-8527.2024.126.](https://kns.cnki.net/kcms2/article/abstract?v=Kc_NM-iOCEX6JRAH2OmaNHjrs8TRbqyc2sFNE-XxobeLkjSHJhXcleyZalABTfYq-Dq1PcPPA6sVY2fP6E601rtMV4Vy2xCLwI_zu7lLBBo13eSU4rxk4PE6R1ceO8BBSjRwWUGONOyNQEPdAzAhfztcMCEiNzTMCVv6eIUmikoBKIO5FfoChw==)
 
 #### 题目
 

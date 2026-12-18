@@ -13,11 +13,11 @@ slug: 20231015
 
 > 2023 China Geoscience Union Annual Meeting  
 > Session 97: New Advances in Structural Theory, Technology and Practice of Oil and Gas Bearing Basins  
-> Time：**October 16th**  
-> Location：**Zhuhai, Zhuhai International Convention and Exhibition Center, Exhibition Center, 2nd Floor, VIP-1**   
-> Title：**Application of Discrete Element Numerical Simulation in Quantitative Analysis of Structural Deformation in Oil and Gas Bearing Basins: Research Status, Application Examples, Advantages and Challenges**  
-> Reporter：*Changsheng Li*  
-> Authors：Changsheng Li<sup>1*</sup>，Hongwei Yin<sup>2</sup>，Wenqiao Xu<sup>2</sup>，Wei Wang<sup>2</sup>，Zhenyun Wu<sup>1</sup>，Zhao Zhang<sup>1</sup>   
+> Time: **October 16th**  
+> Location: **Zhuhai, Zhuhai International Convention and Exhibition Center, Exhibition Center, 2nd Floor, VIP-1**   
+> Title: **Application of Discrete Element Numerical Simulation in Quantitative Analysis of Structural Deformation in Oil and Gas Bearing Basins: Research Status, Application Examples, Advantages and Challenges**  
+> Reporter: *Changsheng Li*  
+> Authors: Changsheng Li<sup>1*</sup>, Hongwei Yin<sup>2</sup>, Wenqiao Xu<sup>2</sup>, Wei Wang<sup>2</sup>, Zhenyun Wu<sup>1</sup>, Zhao Zhang<sup>1</sup>   
 > 1. School of Earth Sciences, East China University of Technology, Nanchang, Jiangxi 330013, China 
 > 2. School of Earth Sciences and Engineering, Nanjing University, Nanjing, Jiangsu 210023, China
 > *Corresponding Author E-mail: lichangsheng@ecut.edu.cn

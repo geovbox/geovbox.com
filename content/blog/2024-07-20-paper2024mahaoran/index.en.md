@@ -10,13 +10,11 @@ tags:
 authors:
     - Haoran Ma
 images:
-    - Structural deformation and volumetric strain of Model 4.png
+    - 图9模型4构造变形与体积应变.png
 slug: 20240720
 ---
 
-This paper simulates the formation and evolution of landward-dipping and seaward-dipping faults through discrete element numerical simulation to explore the controlling factors of fault geometric development characteristics, providing insights and theoretical basis for the tectonic evolution mechanism of the East China Sea Basin and the formation of marginal sea basins[(Haoran Ma,2024)](#refer-qu2024)。
-
-<div id="refer-ma2024"></div>
+This paper simulates the formation and evolution of landward-dipping and seaward-dipping faults through discrete element numerical simulation to explore the controlling factors of fault geometric development characteristics, providing insights and theoretical basis for the tectonic evolution mechanism of the East China Sea Basin and the formation of marginal sea basins[(Haoran Ma,2024)](#refer-qu2024). <div id="refer-ma2024"></div>
 
 [Haoran Ma,Jinbao Su,Maomao Wang,et al.Numerical Simulation of Differential Fault Evolution in Marginal Sea Basins: A Case Study of the Pingbei Slope Zone in the Xihu Depression[J].Marine Geology & Quaternary Geology,**2024**,44(01):81-95.](https://kns.cnki.net/kcms2/article/abstract?v=FqYZq-Q0wRQbYEmrDX8Mje95BMn_IPljoXMr0YcRIfyJ1IlbvIoNObYw-CP0JywPXVbQn7kkFLk4V50vOx_n1IQ6hfgsz_6iwt6NLSyQDXui7-EYgBwg0DTWZZnfCf94zdfADO88tHkG-JH5JL8v_aHlCTlvFu8NogMJqpOCjrQ=&uniplatform=NZKPT)
 
@@ -26,7 +24,7 @@ Numerical Simulation of Differential Fault Evolution in Marginal Sea Basins: A C
 
 
 #### Authors
-Haoran Ma<sup>1</sup>，Jinbao Su<sup>1</sup>，Maomao Wang<sup>1</sup>，Peigang Ren<sup>2</sup>，Mingxuan Tan<sup>1</sup>
+Haoran Ma<sup>1</sup>, Jinbao Su<sup>1</sup>, Maomao Wang<sup>1</sup>, Peigang Ren<sup>2</sup>, Mingxuan Tan<sup>1</sup>
 
 1. College of Oceanography, Hohai University, Nanjing 210098, China
 2. Science and Technology Development Branch, SINOPEC East China Petroleum Engineering Co., Ltd., Nanjing 210098, China
@@ -43,7 +41,7 @@ During the Mesozoic and Cenozoic basin formation of the East China Sea Shelf Bas
 <center><h5>Fig. 7 Structural deformation, volumetric strain, and fault displacement statistics of Model 2</h5></center>
 {{< figure src="图8模型3 构造变形、体积应变及断层断距统计.png" title="" width="600px" >}}
 <center><h5>Fig. 8 Structural deformation, volumetric strain, and fault displacement statistics of Model 3</h5></center>
-{{< figure src="Structural deformation and volumetric strain of Model 4.png" title="" width="600px" >}}
+{{< figure src="图9模型4构造变形与体积应变.png" title="" width="600px" >}}
 <center><h5>Fig. 9 Structural deformation and volumetric strain of Model 4</h5></center>
 {{< figure src="图10模型5构造变形、体积应变及断层断距统计.png" title="" width="600px" >}}
 <center><h5>Fig. 10 Structural deformation, volumetric strain, and fault displacement statistics of Model 5</h5></center>

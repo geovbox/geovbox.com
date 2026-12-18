@@ -25,7 +25,7 @@ VBOX采用成熟的接触力学模型，配备有完善的软件手册与构造�
 - 适合构造模拟的接触力学模型  
   [Hardy et al, 2009](http://pdfs.semanticscholar.org/9d92/6eda2b7a1e31b35c451c503bcd95dfe7c877.pdf); [Morgan, 2015](http://scholarship.rice.edu/bitstream/1911/80855/1/jgrb51133.pdf)
 - 一天内即可完成相关计算
-- 丰富的构造模拟[实例](/gallery/)
+- 丰富的构造模拟[实例](https://doc.geovbox.com/latest/gallery/)
 - 登陆南京大学高性能计算中心 [http://hpcc.nju.edu.cn](http://hpcc.nju.edu.cn)，即可使用。
 
 

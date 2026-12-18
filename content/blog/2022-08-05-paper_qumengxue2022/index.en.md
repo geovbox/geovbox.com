@@ -13,10 +13,8 @@ images:
 slug: 20220805
 ---
 
-This paper primarily investigates the influence of pre-existing structures and combinations of double décollement layers with varying cohesive strengths on the structural deformation of fold-and-thrust belts. The experimental results indicate that in the presence of two décollement layers with equal cohesive strengths, stress preferentially propagates along the upper décollement layer. By integrating this with the geological model of the Bogda Mountains, it is suggested that pre-existing structures and a double décollement layer configuration with "weaker upper and stronger lower" layers are the key factors controlling the Cenozoic structural deformation of the northern margin of the Bogda Mountains.[(Mengxue Qu et al.,2022)](#refer-qu2022)。
-
-<div id="refer-qu2022"></div>
-[[1]Mengxue Qu,Xiaogan Cheng ,Hefeng Tian ,Hanlin Chen ,Hongzhou Yu , Changjin Chen,Siyao Sun. The Influence of Double-Décollement Strength on Tectonic Deformation in the Northern Margin of the Bogda Mountains: Based on Discrete Element Numerical Simulation.[J/OL].Earth Sciences:1-14[（Acceptance and finalization of manuscript）Online first publication date：2022-06-24].](http://kns.cnki.net/kcms/detail/42.1874.P.20220623.1802.006.html)   
+This paper primarily investigates the influence of pre-existing structures and combinations of double décollement layers with varying cohesive strengths on the structural deformation of fold-and-thrust belts. The experimental results indicate that in the presence of two décollement layers with equal cohesive strengths, stress preferentially propagates along the upper décollement layer. By integrating this with the geological model of the Bogda Mountains, it is suggested that pre-existing structures and a double décollement layer configuration with "weaker upper and stronger lower" layers are the key factors controlling the Cenozoic structural deformation of the northern margin of the Bogda Mountains.[(Mengxue Qu et al.,2022)](#refer-qu2022). <div id="refer-qu2022"></div>
+[[1]Mengxue Qu,Xiaogan Cheng ,Hefeng Tian ,Hanlin Chen ,Hongzhou Yu, Changjin Chen,Siyao Sun. The Influence of Double-Décollement Strength on Tectonic Deformation in the Northern Margin of the Bogda Mountains: Based on Discrete Element Numerical Simulation.[J/OL].Earth Sciences:1-14[(Acceptance and finalization of manuscript)Online first publication date: 2022-06-24].](http://kns.cnki.net/kcms/detail/42.1874.P.20220623.1802.006.html)   
 
 #### Title
 

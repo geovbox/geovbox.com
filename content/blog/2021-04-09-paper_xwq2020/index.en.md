@@ -13,9 +13,7 @@ images:
 slug: 20210409
 ---
 
-This study reveals that pre-existing faults influence the propagation of structures in fold-thrust belts, leading to variations in the morphology of subsalt wedges, the number of faults, and the structural styles of suprasalt deformation. Syntectonic sedimentation enhances the differential deformation between suprasalt and subsalt layers, while increased detachment layer strength reduces their stratified deformation. By comparing the simulation results with the structural characteristics of the eastern and western segments of the Kuqa Depression, we suggest that pre-existing faults may be a key factor driving the differential evolution of subsalt structures in the Kuqa Depression [(Xu et al., 2020)](#refer-xu2020)。
-
-<div id="refer-xu2020"></div>
+This study reveals that pre-existing faults influence the propagation of structures in fold-thrust belts, leading to variations in the morphology of subsalt wedges, the number of faults, and the structural styles of suprasalt deformation. Syntectonic sedimentation enhances the differential deformation between suprasalt and subsalt layers, while increased detachment layer strength reduces their stratified deformation. By comparing the simulation results with the structural characteristics of the eastern and western segments of the Kuqa Depression, we suggest that pre-existing faults may be a key factor driving the differential evolution of subsalt structures in the Kuqa Depression [(Xu et al., 2020)](#refer-xu2020). <div id="refer-xu2020"></div>
 [Wenqiao Xu,Wei Wang*,Hongwei Yin,Dong Jia,Changsheng Li,Gengxiong Yang,Gang Li.Numerical simulation of different subsalt structural features and their evolution in the eastern and western segments of the Kuqa depression.**Acta Geologica Sinica**, 2020, 94(06): 1740-1751. ](https://doi.org/10.19762/j.cnki.dizhixuebao.2020083)   
 
 #### Title
