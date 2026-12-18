@@ -1,0 +1,1550 @@
+<!DOCTYPE html><html lang="en" >
+
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  
+  
+  
+    <meta name="generator" content="Wowchemy 5.5.0 for Hugo" />
+  
+
+  
+  
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+  
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  
+
+  
+  
+  
+    
+      
+      <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto+Mono&family=Roboto:wght@400;700&display=swap">
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto+Mono&family=Roboto:wght@400;700&display=swap" media="print" onload="this.media='all'">
+    
+  
+
+  
+  
+  
+  
+  
+  
+
+  
+
+  
+  
+  
+    
+  
+  <meta name="description" content="Paper: Zheng et al. (2026), Tectonics, 45, e2025TC009335
+Software: 2D discrete element software ZDEM.
+  Citation: Zheng, J., Wu, Z., Tang, X., He, X., Liu, Y., Yan, J., &amp; Miocic, J." />
+
+  
+    <link rel="alternate" hreflang="zh" href="https://geovbox.com/blog/20261109-tectonics-inherited-fault-dip/" />
+  
+  <link rel="alternate" hreflang="en" href="https://geovbox.com/en/blog/20261109-tectonics-inherited-fault-dip/" />
+
+  
+  
+  
+    <meta name="theme-color" content="#1565c0" />
+  
+
+  
+  
+
+  
+
+  <link rel="stylesheet" href="/css/vendor-bundle.min.c7b8d9abd591ba2253ea42747e3ac3f5.css" media="print" onload="this.media='all'">
+
+  
+  
+  
+    
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.1/css/academicons.min.css" integrity="sha512-W0xM4mr6dEP9nREo7Z9z+9X70wytKvMGeDsj7ps2+xg5QPrEBXC8tAW1IFnzjR6eoJ90JmCnFzerQJTLzIEHjA==" crossorigin="anonymous" media="print" onload="this.media='all'">
+    
+
+    
+    
+    
+    
+      
+      
+    
+    
+    
+
+    
+    
+    
+      
+    
+    
+      
+      
+        
+          <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@10.2.1/build/styles/github.min.css" crossorigin="anonymous" title="hl-light" media="print" onload="this.media='all'">
+          <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@10.2.1/build/styles/dracula.min.css" crossorigin="anonymous" title="hl-dark" media="print" onload="this.media='all'" disabled>
+        
+      
+    
+
+    
+    
+    
+
+    
+
+    
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+        
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+      
+      
+
+      
+      
+
+      
+    
+  
+
+  
+  
+  
+  
+  
+  <link rel="stylesheet" href="/css/wowchemy.1052fab8b7700a3dc49ee23683097d66.css" />
+
+  
+
+
+
+  
+
+
+  
+
+
+  
+
+
+  <script>
+    var _hmt = _hmt || [];
+    (function() {
+      var hm = document.createElement("script");
+      hm.src = "https://hm.baidu.com/hm.js?3b4b7fe5371618b984124ff194544bed";
+      var s = document.getElementsByTagName("script")[0];
+      s.parentNode.insertBefore(hm, s);
+    })();
+  </script>
+
+
+
+  
+  
+  
+
+  
+
+  
+    <link rel="manifest" href="/en/manifest.webmanifest" />
+  
+
+  <link rel="icon" type="image/png" href="/media/icon_hua235b20c26de23a006d4e436991121ab_912_32x32_fill_lanczos_center_3.png" />
+  <link rel="apple-touch-icon" type="image/png" href="/media/icon_hua235b20c26de23a006d4e436991121ab_912_180x180_fill_lanczos_center_3.png" />
+
+  <link rel="canonical" href="https://geovbox.com/en/blog/20261109-tectonics-inherited-fault-dip/" />
+
+  
+  
+  
+  
+  
+  
+  
+  
+    
+    
+  
+  
+
+  
+  
+    
+    
+  
+  <meta property="twitter:card" content="summary" />
+  
+  <meta property="og:site_name" content="ZDEM Official Website" />
+  <meta property="og:url" content="https://geovbox.com/en/blog/20261109-tectonics-inherited-fault-dip/" />
+  <meta property="og:title" content="Inherited Fault Angle Control on Basin Inversion Structures in the East China Sea: Insights From Numerical Simulations (Tectonics) | ZDEM Official Website" />
+  <meta property="og:description" content="Paper: Zheng et al. (2026), Tectonics, 45, e2025TC009335
+Software: 2D discrete element software ZDEM.
+  Citation: Zheng, J., Wu, Z., Tang, X., He, X., Liu, Y., Yan, J., &amp; Miocic, J." /><meta property="og:image" content="https://geovbox.com/media/icon_hua235b20c26de23a006d4e436991121ab_912_512x512_fill_lanczos_center_3.png" />
+    <meta property="twitter:image" content="https://geovbox.com/media/icon_hua235b20c26de23a006d4e436991121ab_912_512x512_fill_lanczos_center_3.png" /><meta property="og:locale" content="en" />
+  
+    
+      <meta
+        property="article:published_time"
+        content="2026-11-09T00:00:00&#43;00:00"
+      />
+    
+    <meta property="article:modified_time" content="2026-11-09T00:00:00&#43;00:00">
+  
+
+  
+
+
+
+  
+
+  
+
+  
+
+
+
+
+
+  <title>Inherited Fault Angle Control on Basin Inversion Structures in the East China Sea: Insights From Numerical Simulations (Tectonics) | ZDEM Official Website</title>
+</head>
+
+
+<body id="top" data-spy="scroll" data-offset="70" data-target="#TableOfContents" class="page-wrapper   " data-wc-page-id="f692c23583467fe6bed948956834829f" >
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  <script src="/js/wowchemy-init.min.14a0ed61c6dbd594b9c75193b25be179.js"></script>
+
+  
+
+
+<aside class="search-modal" id="search">
+  <div class="container">
+    <section class="search-header">
+
+      <div class="row no-gutters justify-content-between mb-3">
+        <div class="col-6">
+          <h1>Search</h1>
+        </div>
+        <div class="col-6 col-search-close">
+          <a class="js-search" href="#" aria-label="Close"><i class="fas fa-times-circle text-muted" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div id="search-box">
+        
+        <input name="q" id="search-query" placeholder="Search..." autocapitalize="off"
+        autocomplete="off" autocorrect="off" spellcheck="false" type="search" class="form-control"
+        aria-label="Search...">
+        
+      </div>
+
+      
+      
+
+      
+
+    </section>
+    <section class="section-search-results">
+
+      <div id="search-hits">
+        
+      </div>
+
+    </section>
+  </div>
+</aside>
+
+
+
+  <div class="page-header">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+<header class="header--fixed">
+  <nav class="navbar navbar-expand-lg navbar-light compensate-for-scrollbar" id="navbar-main">
+    <div class="container-xl">
+
+      
+      <div class="d-none d-lg-inline-flex">
+        <a class="navbar-brand" href="/en/">ZDEM Official Website</a>
+      </div>
+      
+
+      
+      <button type="button" class="navbar-toggler" data-toggle="collapse"
+              data-target="#navbar-content" aria-controls="navbar-content" aria-expanded="false" aria-label="Toggle navigation">
+      <span><i class="fas fa-bars"></i></span>
+      </button>
+      
+
+      
+      <div class="navbar-brand-mobile-wrapper d-inline-flex d-lg-none">
+        <a class="navbar-brand" href="/en/">ZDEM Official Website</a>
+      </div>
+      
+
+      
+      
+      <div class="navbar-collapse main-menu-item collapse justify-content-end" id="navbar-content">
+
+        
+        <ul class="navbar-nav d-md-inline-flex">
+          
+
+          
+
+          
+          
+          
+
+          
+
+          
+          
+          
+          
+
+          
+            
+            
+          
+
+          <li class="nav-item">
+            <a class="nav-link " href="/en/#"><span>Home</span></a>
+          </li>
+
+          
+          
+
+          
+
+          
+          
+          
+            
+          
+
+          
+
+          
+          
+          
+          
+
+          
+            
+              
+              
+            
+            
+              
+              
+              
+                
+              
+              
+            
+          
+
+          <li class="nav-item">
+            <a class="nav-link " href="/en/#posts"><span>News</span></a>
+          </li>
+
+          
+          
+
+          
+
+          
+          
+          
+            
+          
+
+          
+
+          
+          
+          
+          
+
+          
+            
+              
+              
+            
+            
+              
+              
+              
+                
+              
+              
+            
+          
+
+          <li class="nav-item">
+            <a class="nav-link " href="/en/#video"><span>Video</span></a>
+          </li>
+
+          
+          
+
+          
+
+          
+          
+          
+            
+          
+
+          
+
+          
+          
+          
+          
+
+          
+            
+              
+              
+            
+            
+              
+              
+              
+                
+              
+              
+            
+          
+
+          <li class="nav-item">
+            <a class="nav-link " href="/en/#docs"><span>Manual</span></a>
+          </li>
+
+          
+          
+
+          
+
+          
+          
+          
+            
+              
+            
+          
+
+          
+
+          
+          
+          
+          
+
+          
+            
+              
+              
+            
+            
+          
+
+          <li class="nav-item">
+            <a class="nav-link " href="https://doc.geovbox.com/latest/gallery/" target="_blank" rel="noopener"><span>Gallery</span></a>
+          </li>
+
+          
+          
+
+          
+
+          
+          
+          
+            
+              
+            
+          
+
+          
+
+          
+          
+          
+          
+
+          
+            
+              
+              
+            
+            
+          
+
+          <li class="nav-item">
+            <a class="nav-link " href="https://doc.geovbox.com/latest/papers/" target="_blank" rel="noopener"><span>Papers</span></a>
+          </li>
+
+          
+          
+
+          
+
+          
+          
+          
+            
+          
+
+          
+
+          
+          
+          
+          
+
+          
+            
+              
+              
+            
+            
+              
+              
+              
+                
+              
+              
+            
+          
+
+          <li class="nav-item">
+            <a class="nav-link " href="/en/#download"><span>Software</span></a>
+          </li>
+
+          
+          
+
+          
+
+          
+          
+          
+            
+          
+
+          
+
+          
+          
+          
+          
+
+          
+            
+              
+              
+            
+            
+              
+              
+              
+                
+              
+              
+            
+          
+
+          <li class="nav-item">
+            <a class="nav-link " href="/en/#users"><span>Users</span></a>
+          </li>
+
+          
+          
+
+          
+
+          
+          
+          
+            
+          
+
+          
+
+          
+          
+          
+          
+
+          
+            
+              
+              
+            
+            
+              
+              
+              
+                
+              
+              
+            
+          
+
+          <li class="nav-item">
+            <a class="nav-link " href="/en/#contact"><span>Contact</span></a>
+          </li>
+
+          
+          
+
+          
+
+          
+          
+          
+            
+          
+
+          
+
+          
+          
+          
+          
+
+          
+            
+              
+              
+            
+            
+          
+
+          <li class="nav-item">
+            <a class="nav-link " href="/en/index.xml"><span><i class="fas fa-rss"></i></span></a>
+          </li>
+
+          
+          
+
+        
+
+          
+        </ul>
+      </div>
+
+      <ul class="nav-icons navbar-nav flex-row ml-auto d-flex pl-md-2">
+
+        
+        
+
+        
+        
+        <li class="nav-item">
+          <a class="nav-link js-search" href="#" aria-label="Search"><i class="fas fa-search" aria-hidden="true"></i></a>
+        </li>
+        
+
+        
+        
+        
+
+        
+        
+        <li class="nav-item dropdown i18n-dropdown">
+          <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown"
+             aria-haspopup="true" aria-label="Languages">
+            <i class="fas fa-globe mr-1" aria-hidden="true"></i><span class="d-none d-lg-inline">English</span></a>
+          <div class="dropdown-menu">
+            <div class="dropdown-item dropdown-item-active">
+              <span>English</span>
+            </div>
+            
+            <a class="dropdown-item" href="https://geovbox.com/blog/20261109-tectonics-inherited-fault-dip/">
+              <span>中文 (简体)</span>
+            </a>
+            
+          </div>
+        </li>
+        
+
+      </ul>
+
+    </div>
+  </nav>
+</header>
+
+
+  </div>
+
+  <div class="page-body">
+    
+    
+    
+
+    <article class="article">
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+  
+  
+  
+<div class="article-container pt-3">
+  <h1>Inherited Fault Angle Control on Basin Inversion Structures in the East China Sea: Insights From Numerical Simulations (Tectonics)</h1>
+
+  
+
+  
+    
+
+
+<div class="article-metadata">
+
+  
+  
+  
+  
+  <div>
+    
+
+  <span >
+      <a href="/en/authors/jinhang-zheng/">Jinhang Zheng</a></span>
+  </div>
+  
+  
+
+  
+  <span class="article-date">
+    
+    
+      
+    
+    Nov 9, 2026
+  </span>
+  
+
+  
+
+  
+
+  
+  
+  
+  
+
+  
+  
+  <span class="middot-divider"></span>
+  <span class="article-categories">
+    <i class="fas fa-folder mr-1"></i><a href="/en/category/article/">Article</a></span>
+  
+
+</div>
+
+    
+
+
+
+
+
+  
+</div>
+
+
+
+  <div class="article-container">
+
+    <div class="article-style">
+      <blockquote>
+<p><strong>Paper:</strong> <a href="https://doi.org/10.1029/2025TC009335" target="_blank" rel="noopener">Zheng et al. (2026), Tectonics, 45, e2025TC009335</a><br>
+<strong>Software:</strong> 2D discrete element software ZDEM.</p>
+</blockquote>
+<div id="refer-Zheng2026"></div>
+<p><strong>Citation:</strong> Zheng, J., Wu, Z., Tang, X., He, X., Liu, Y., Yan, J., &amp; Miocic, J. M. (2026). Inherited fault angle control on basin inversion structures in the East China Sea: Insights from numerical simulations. <em>Tectonics, 45</em>, e2025TC009335. <a href="https://doi.org/10.1029/2025TC009335" target="_blank" rel="noopener">https://doi.org/10.1029/2025TC009335</a></p>
+<h4 id="title">Title</h4>
+<p><strong>Inherited Fault Angle Control on Basin Inversion Structures in the East China Sea: Insights From Numerical Simulations</strong></p>
+<h4 id="authors">Authors</h4>
+<p>Jinhang Zheng<sup>1,2</sup>, Zhiping Wu<sup>1,2</sup>, Xianjun Tang<sup>3</sup>, Xinjian He<sup>3</sup>, Yiming Liu<sup>1,2</sup>, Jinliang Yan<sup>1,2</sup>, and Johannes M. Miocic<sup>4</sup></p>
+<ol>
+<li>State Key Laboratory of Deep Oil and Gas, China University of Petroleum (East China), Qingdao, China.</li>
+<li>School of Geosciences, China University of Petroleum (East China), Qingdao, China.</li>
+<li>Shanghai Branch of CNOOC Ltd, Shanghai, China.</li>
+<li>Energy and Sustainability Research Institute, University of Groningen, Groningen, The Netherlands.</li>
+</ol>
+<h4 id="abstract">Abstract</h4>
+<p>Basin inversion involves the contractional reactivation of inherited extensional structures, and inherited fault dip is known to influence reactivation potential: during inversion, lower-angle inherited faults are generally more favorably oriented for reverse reactivation than steep normal faults. In the Xihu Sag of the East China Sea, the Jiaxing and Ningbo segments of the Central Anticline Structural Zone show contrasting inversion styles. The principal inherited faults beneath these segments differ in dip, we combine seismic-stratigraphic interpretation with two-dimensional discrete-element models to test whether inherited fault dip explains this difference. The experiments include one reference model and inherited faults dipping 30°, 45°, 60°, and 80°, each subjected to extension followed by equal-magnitude shortening. The models reproduce three inversion modes: the 30° and 45° faults undergo efficient reverse reactivation and accommodate most shortening by slip reversal along the inherited plane; the 60° fault produces a hybrid fault-fold system in which shortening is partitioned among partial reactivation, fold amplification, and breakthrough thrusting; and the 80° fault is only weakly reactivated as shortening is transferred into fold growth and a footwall shortcut thrust. The Jiaxing segment contains steeper inherited faults associated with tighter and higher-relief folds, whereas the Ningbo segment contains more moderately dipping faults associated with broader, lower-amplitude folds and more continuous inherited-fault reactivation. Together with the seismic observations, these results suggest that dip-dependent shortening partitioning explains the contrasting inversion styles of the Jiaxing and Ningbo segments and provides a framework for interpreting structural differences in inverted rift basins.</p>
+<h3 id="representative-figures">Representative Figures</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<figure  >
+  <div class="d-flex justify-content-center">
+    <div class="w-100" ><img alt="" srcset="
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure2_hu25d744f1b96eede93eb4b16e0082b6b6_2653693_d4dcff60fa8a0b0132dfffee2894c4e5.webp 400w,
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure2_hu25d744f1b96eede93eb4b16e0082b6b6_2653693_928fd0e591e06d84a1a70aaef53a9d27.webp 760w,
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure2_hu25d744f1b96eede93eb4b16e0082b6b6_2653693_1200x1200_fit_q75_h2_lanczos.webp 1200w"
+               src="/en/blog/20261109-tectonics-inherited-fault-dip/Figure2_hu25d744f1b96eede93eb4b16e0082b6b6_2653693_d4dcff60fa8a0b0132dfffee2894c4e5.webp"
+               width="900px"
+               height="678"
+               loading="lazy" data-zoomable /></div>
+  </div></figure>
+<h5>Figure 2. (a, b) Plate-tectonic setting of East Asia. (c) Structural framework of the East China Sea Basin. (d) Two-way-traveltime (TWT) structure map of the interpreted T16 seismic horizon in the Xihu Sag, showing faults, structural zones, wells, seismic profiles AA′ and BB′, and the 3D seismic survey extent.</h5>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<figure  >
+  <div class="d-flex justify-content-center">
+    <div class="w-100" ><img alt="" srcset="
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure7_hu683c83af2870a72efe059142d78bdb42_13007838_28f225a1af518edacb7a44c16b401580.webp 400w,
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure7_hu683c83af2870a72efe059142d78bdb42_13007838_0c747c1bdd809862c15c62c4eea4f570.webp 760w,
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure7_hu683c83af2870a72efe059142d78bdb42_13007838_1200x1200_fit_q75_h2_lanczos.webp 1200w"
+               src="/en/blog/20261109-tectonics-inherited-fault-dip/Figure7_hu683c83af2870a72efe059142d78bdb42_13007838_28f225a1af518edacb7a44c16b401580.webp"
+               width="800px"
+               height="760"
+               loading="lazy" data-zoomable /></div>
+  </div></figure>
+<h5>Figure 7. Representative interpreted seismic sections extracted from the 3D seismic volume. (a) Section AA′ across the Jiaxing segment of the Central Anticline Structural Zone. (b) Section BB′ across the Ningbo segment. Locations are shown in Figure 2d. Thicker black lines highlight the principal inherited faults used in the comparison; horizon labels and slip indicators follow the original interpretation.</h5>
+<p>The models are 40 km wide and 10 km thick, each with about 150,000 particles, above a basal velocity discontinuity (VD). Each model is first extended by 8 km (from 40 to 48 km, 20%) and then shortened by 8 km (16.7%); syn-tectonic marker layers are added after 4 km and 8 km of extension.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<figure  >
+  <div class="d-flex justify-content-center">
+    <div class="w-100" ><img alt="" srcset="
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure6_hu9c22f2e9e269ec1321955bcd5c190b2f_520979_a8d94fb0327e441c0533d6910b5962d5.webp 400w,
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure6_hu9c22f2e9e269ec1321955bcd5c190b2f_520979_042807b13614af488d01f68dba656642.webp 760w,
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure6_hu9c22f2e9e269ec1321955bcd5c190b2f_520979_1200x1200_fit_q75_h2_lanczos.webp 1200w"
+               src="/en/blog/20261109-tectonics-inherited-fault-dip/Figure6_hu9c22f2e9e269ec1321955bcd5c190b2f_520979_a8d94fb0327e441c0533d6910b5962d5.webp"
+               width="900px"
+               height="455"
+               loading="lazy" data-zoomable /></div>
+  </div></figure>
+<h5>Figure 6. Initial configurations of the DEM models. (a) Reference model without an inherited fault. (b–e) Models with inherited weak zones dipping at 80°, 60°, 45°, and 30°, respectively. VD denotes the basal velocity discontinuity. (f) Reference differential stress–axial strain curves for different interparticle friction coefficients, adapted from Li (2019).</h5>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<figure  >
+  <div class="d-flex justify-content-center">
+    <div class="w-100" ><img alt="" srcset="
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure10_hu25d744f1b96eede93eb4b16e0082b6b6_2009244_f03188d36e0bf57a97bb09156979449e.webp 400w,
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure10_hu25d744f1b96eede93eb4b16e0082b6b6_2009244_83994863408458be12d0d35ab4403969.webp 760w,
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure10_hu25d744f1b96eede93eb4b16e0082b6b6_2009244_1200x1200_fit_q75_h2_lanczos.webp 1200w"
+               src="/en/blog/20261109-tectonics-inherited-fault-dip/Figure10_hu25d744f1b96eede93eb4b16e0082b6b6_2009244_f03188d36e0bf57a97bb09156979449e.webp"
+               width="1000px"
+               height="611"
+               loading="lazy" data-zoomable /></div>
+  </div></figure>
+<h5>Figure 10. Distortional strain superimposed on the colored strata (column 1), two-dimensional volumetric strain (column 2), and maximum shear stress (column 3) for the 60° inherited-fault model at (a) 4 km and (b) 8 km of extension, followed by (c) 4 km and (d) 8 km of shortening. F1 is the inherited fault; F2–F6 formed during the experiment.</h5>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<figure  >
+  <div class="d-flex justify-content-center">
+    <div class="w-100" ><img alt="" srcset="
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure14_hu3f1fa6a5bb5a2c8ead77b4c2ee062054_298559_0d0aa7cdfd59ed63f6dd5c61bd91bf6f.webp 400w,
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure14_hu3f1fa6a5bb5a2c8ead77b4c2ee062054_298559_a18bdc60c76e2140f095eceb6cee7769.webp 760w,
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure14_hu3f1fa6a5bb5a2c8ead77b4c2ee062054_298559_1200x1200_fit_q75_h2_lanczos.webp 1200w"
+               src="/en/blog/20261109-tectonics-inherited-fault-dip/Figure14_hu3f1fa6a5bb5a2c8ead77b4c2ee062054_298559_0d0aa7cdfd59ed63f6dd5c61bd91bf6f.webp"
+               width="850px"
+               height="576"
+               loading="lazy" data-zoomable /></div>
+  </div></figure>
+<h5>Figure 14. Displacement behavior of inherited faults during extension and inversion for different initial dip angles. Positive and negative displacement values denote net cumulative normal-sense and reverse-sense displacement, respectively.</h5>
+<table>
+<thead>
+<tr>
+<th>Initial inherited fault dip</th>
+<th>Main deformation pathway</th>
+<th>Inversion response</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>30°–45°</td>
+<td>Efficient reverse reactivation of the inherited fault</td>
+<td>Most shortening is taken up by slip reversal on the old fault plane; broad folds; net displacement of F1 crosses zero</td>
+</tr>
+<tr>
+<td>60°</td>
+<td>Partial reactivation, fold amplification and new thrusting</td>
+<td>Hybrid fault–fold system with a new breakthrough back-thrust</td>
+</tr>
+<tr>
+<td>80°</td>
+<td>Fold growth and new thrusts take up more shortening</td>
+<td>Weak reactivation of the steep fault; footwall shortcut thrust</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<figure  >
+  <div class="d-flex justify-content-center">
+    <div class="w-100" ><img alt="" srcset="
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure15_hu25d744f1b96eede93eb4b16e0082b6b6_3425673_131f567e9071bd1f6bed893a1c0b1238.webp 400w,
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure15_hu25d744f1b96eede93eb4b16e0082b6b6_3425673_c679677c30c4127acea498c2ae991b52.webp 760w,
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure15_hu25d744f1b96eede93eb4b16e0082b6b6_3425673_1200x1200_fit_q75_h2_lanczos.webp 1200w"
+               src="/en/blog/20261109-tectonics-inherited-fault-dip/Figure15_hu25d744f1b96eede93eb4b16e0082b6b6_3425673_131f567e9071bd1f6bed893a1c0b1238.webp"
+               width="900px"
+               height="760"
+               loading="lazy" data-zoomable /></div>
+  </div></figure>
+<h5>Figure 15. (a–d) Final extensional-stage geometries for inherited faults dipping at 30°, 45°, 60°, and 80°. (e–h) Corresponding final shortening-stage geometries. (i–k) Schematic synthesis of the high-angle, intermediate, and low-angle inversion regimes. Paired arrows indicate conceptual local directions of normal compression, σn, and shear traction, τ.</h5>
+<table>
+<thead>
+<tr>
+<th>Natural structure</th>
+<th style="text-align:right">Jiaxing segment</th>
+<th style="text-align:right">Ningbo segment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dip of principal inherited fault</td>
+<td style="text-align:right">~65.8°</td>
+<td style="text-align:right">~48.2°</td>
+</tr>
+<tr>
+<td>Relative relief of T16 (km)</td>
+<td style="text-align:right">~0.72</td>
+<td style="text-align:right">~0.52</td>
+</tr>
+<tr>
+<td>Full width at half relief (km)</td>
+<td style="text-align:right">~1.91</td>
+<td style="text-align:right">~4.13</td>
+</tr>
+<tr>
+<td>Relief / width ratio</td>
+<td style="text-align:right">0.375</td>
+<td style="text-align:right">0.126</td>
+</tr>
+<tr>
+<td>Compared model</td>
+<td style="text-align:right">60° model</td>
+<td style="text-align:right">45° model</td>
+</tr>
+<tr>
+<td>Relief / width ratio in the model</td>
+<td style="text-align:right">~0.283</td>
+<td style="text-align:right">~0.084</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<figure  >
+  <div class="d-flex justify-content-center">
+    <div class="w-100" ><img alt="" srcset="
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure16_hu25d744f1b96eede93eb4b16e0082b6b6_2016687_9df8b30abbb16ac0975e5e00bde8514b.webp 400w,
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure16_hu25d744f1b96eede93eb4b16e0082b6b6_2016687_b8274a54d449b1f9fa8c696da67536a3.webp 760w,
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure16_hu25d744f1b96eede93eb4b16e0082b6b6_2016687_1200x1200_fit_q75_h2_lanczos.webp 1200w"
+               src="/en/blog/20261109-tectonics-inherited-fault-dip/Figure16_hu25d744f1b96eede93eb4b16e0082b6b6_2016687_9df8b30abbb16ac0975e5e00bde8514b.webp"
+               width="1000px"
+               height="760"
+               loading="lazy" data-zoomable /></div>
+  </div></figure>
+<h5>Figure 16. Comparison of locally depth-converted seismic interpretations and two-dimensional DEM results. (a) Jiaxing interpretation from the local window in Figure 7a. (b) Final shortening-stage configuration of the 60° model. (c) Ningbo interpretation from the local window in Figure 7b. (d) Final shortening-stage configuration of the 45° model.</h5>
+<h3 id="conclusions">Conclusions</h3>
+<ol>
+<li><strong>Inherited fault dip controls how shortening is partitioned during inversion.</strong> In the 2D DEM models, the 30° and 45° faults accommodate reverse slip efficiently; the 60° model combines partial reactivation, fold amplification and new thrusting; the 80° model transfers more shortening into folding and a footwall shortcut thrust.</li>
+<li><strong>Displacement histories distinguish partial reverse reactivation from net inversion.</strong> A decrease in cumulative normal displacement shows that reverse slip is cancelling earlier extension; only when the cumulative displacement crosses zero has the fault become net reverse.</li>
+<li><strong>The seismic examples and the models show consistent geometric and kinematic differences.</strong> The ~65.8° inherited fault of the Jiaxing segment is associated with tight, high-relief folds and more prominent reverse faults, whereas the ~48.2° fault of the Ningbo segment is associated with broad folds and more continuous reactivation; the relief/width ratios of the T16 horizon and of the models support this comparison.</li>
+<li><strong>The study provides a mechanical framework for differential inversion structures</strong>, useful for structural interpretation of inverted basins and geometric analysis of fault-controlled traps.</li>
+</ol>
+<h3 id="acknowledgments">Acknowledgments</h3>
+<p>The ZDEM software was used for the discrete element simulations. The authors thank Julia Morgan (Rice University) for the RICEBAL v5.4 code and post-processing scripts, ChangSheng Li for advice on the numerical simulations, and CNOOC for seismic and well data. This study was supported by the National Natural Science Foundation of China (42302155, 42572170) and the National Science and Technology Major Project (2025ZD1402802).</p>
+<h3 id="data-availability">Data Availability</h3>
+<p>The ZDEM website listed in the paper&rsquo;s data availability statement is <a href="http://geovbox.com/en/" target="_blank" rel="noopener">http://geovbox.com/en/</a>, which provides manuals, tutorials, examples and references for VBOX 2.1. The seismic, well and structural map data were provided by the Shanghai Branch of CNOOC Ltd and cannot be made public.</p>
+<h3 id="references">References</h3>
+<p>Please refer to the full list of references in: Zheng, J., Wu, Z., Tang, X., He, X., Liu, Y., Yan, J., &amp; Miocic, J. M. (2026). Inherited fault angle control on basin inversion structures in the East China Sea: Insights from numerical simulations. <em>Tectonics, 45</em>, e2025TC009335. <a href="https://doi.org/10.1029/2025TC009335" target="_blank" rel="noopener">https://doi.org/10.1029/2025TC009335</a></p>
+
+    </div>
+
+    
+
+
+
+
+<div class="article-tags">
+  
+  <a class="badge badge-light" href="/en/tag/east-china-sea-shelf-basin/">East China Sea Shelf Basin</a>
+  
+  <a class="badge badge-light" href="/en/tag/xihu-sag/">Xihu Sag</a>
+  
+  <a class="badge badge-light" href="/en/tag/basin-inversion/">basin inversion</a>
+  
+  <a class="badge badge-light" href="/en/tag/inherited-fault/">inherited fault</a>
+  
+  <a class="badge badge-light" href="/en/tag/shortening-partitioning/">shortening partitioning</a>
+  
+  <a class="badge badge-light" href="/en/tag/discrete-element-modeling/">discrete element modeling</a>
+  
+</div>
+
+
+
+<div class="share-box">
+  <ul class="share">
+    
+      
+      
+      
+        
+      
+      
+      
+      <li>
+        <a href="https://twitter.com/intent/tweet?url=https://geovbox.com/en/blog/20261109-tectonics-inherited-fault-dip/&amp;text=Inherited%20Fault%20Angle%20Control%20on%20Basin%20Inversion%20Structures%20in%20the%20East%20China%20Sea:%20Insights%20From%20Numerical%20Simulations%20%28Tectonics%29" target="_blank" rel="noopener" class="share-btn-twitter" aria-label="twitter">
+          <i class="fab fa-twitter"></i>
+        </a>
+      </li>
+    
+      
+      
+      
+        
+      
+      
+      
+      <li>
+        <a href="https://www.facebook.com/sharer.php?u=https://geovbox.com/en/blog/20261109-tectonics-inherited-fault-dip/&amp;t=Inherited%20Fault%20Angle%20Control%20on%20Basin%20Inversion%20Structures%20in%20the%20East%20China%20Sea:%20Insights%20From%20Numerical%20Simulations%20%28Tectonics%29" target="_blank" rel="noopener" class="share-btn-facebook" aria-label="facebook">
+          <i class="fab fa-facebook"></i>
+        </a>
+      </li>
+    
+      
+      
+      
+        
+      
+      
+      
+      <li>
+        <a href="mailto:?subject=Inherited%20Fault%20Angle%20Control%20on%20Basin%20Inversion%20Structures%20in%20the%20East%20China%20Sea:%20Insights%20From%20Numerical%20Simulations%20%28Tectonics%29&amp;body=https://geovbox.com/en/blog/20261109-tectonics-inherited-fault-dip/" target="_blank" rel="noopener" class="share-btn-email" aria-label="envelope">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </li>
+    
+      
+      
+      
+        
+      
+      
+      
+      <li>
+        <a href="https://www.linkedin.com/shareArticle?url=https://geovbox.com/en/blog/20261109-tectonics-inherited-fault-dip/&amp;title=Inherited%20Fault%20Angle%20Control%20on%20Basin%20Inversion%20Structures%20in%20the%20East%20China%20Sea:%20Insights%20From%20Numerical%20Simulations%20%28Tectonics%29" target="_blank" rel="noopener" class="share-btn-linkedin" aria-label="linkedin-in">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+      </li>
+    
+      
+      
+      
+        
+      
+      
+      
+      <li>
+        <a href="whatsapp://send?text=Inherited%20Fault%20Angle%20Control%20on%20Basin%20Inversion%20Structures%20in%20the%20East%20China%20Sea:%20Insights%20From%20Numerical%20Simulations%20%28Tectonics%29%20https://geovbox.com/en/blog/20261109-tectonics-inherited-fault-dip/" target="_blank" rel="noopener" class="share-btn-whatsapp" aria-label="whatsapp">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+      </li>
+    
+      
+      
+      
+        
+      
+      
+      
+      <li>
+        <a href="https://service.weibo.com/share/share.php?url=https://geovbox.com/en/blog/20261109-tectonics-inherited-fault-dip/&amp;title=Inherited%20Fault%20Angle%20Control%20on%20Basin%20Inversion%20Structures%20in%20the%20East%20China%20Sea:%20Insights%20From%20Numerical%20Simulations%20%28Tectonics%29" target="_blank" rel="noopener" class="share-btn-weibo" aria-label="weibo">
+          <i class="fab fa-weibo"></i>
+        </a>
+      </li>
+    
+  </ul>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+    
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+  </div>
+</article>
+  </div>
+
+  <div class="page-footer">
+    
+    
+    <div class="container">
+      <footer class="site-footer">
+
+  
+
+
+
+  
+    <div class="powered-by d-flex flex-wrap pb-2 justify-content-center">
+      <div class="p-2 font-weight-bold"><i class="fas fa-globe pr-1" aria-hidden="true"></i>Languages:</div>
+      <div class="p-2">English</div>
+      
+        <div class="p-2"><a href="https://geovbox.com/blog/20261109-tectonics-inherited-fault-dip/">中文 (简体)</a></div>
+      
+    </div>
+  
+
+  
+
+  
+
+  
+  
+
+
+
+
+
+
+  
+  <p class="powered-by copyright-license-text">
+    © 2017 – 2026 ZDEM Official Website.
+  </p>
+  
+
+
+
+
+  <p class="powered-by">
+    
+    
+    
+      
+      
+      
+      
+      
+      
+      Published with <a href="https://wowchemy.com/?utm_campaign=poweredby" target="_blank" rel="noopener">Wowchemy</a> — the free, <a href="https://github.com/wowchemy/wowchemy-hugo-themes" target="_blank" rel="noopener">open source</a> website builder that empowers creators.
+    
+  </p>
+</footer>
+
+    </div>
+    
+  </div>
+
+      
+
+    
+    <script src="/js/vendor-bundle.min.fab8b449b814cc9f95b22fcf2e45f05b.js"></script>
+
+    
+    
+    
+      
+
+      
+      
+
+      
+
+      
+        
+        <script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@10.2.1/build/highlight.min.js" integrity="sha512-Ypjm0o7jOxAd4hpdoppSEN0TQOC19UtPAqD+4s5AlXmUvbmmS/YMxYqAqarQYyxTnB6/rqip9qcxlNB/3U9Wdg==" crossorigin="anonymous"></script>
+        
+        
+        <script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@10.2.1/build/languages/bash.min.js" crossorigin="anonymous"></script>
+        
+      
+
+    
+
+    
+    
+    
+
+    
+    
+
+    
+    
+    
+      
+      <script id="search-hit-fuse-template" type="text/x-template">
+        <div class="search-hit" id="summary-{{key}}">
+          <div class="search-hit-content">
+            <div class="search-hit-name">
+              <a href="{{relpermalink}}">{{title}}</a>
+              <div class="article-metadata search-hit-type">{{type}}</div>
+              <p class="search-hit-description">{{snippet}}</p>
+            </div>
+          </div>
+        </div>
+      </script>
+      
+        <script src="https://cdn.jsdelivr.net/gh/krisk/Fuse@v3.2.1/dist/fuse.min.js" integrity="sha512-o38bmzBGX+hD3JHWUFCDA09btWaqrNmoJ3RXLlrysA7PP01Kgs4UlE4MhelE1v5dJR3+cxlR4qQlotsW7jKsnw==" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/gh/julmot/mark.js@8.11.1/dist/jquery.mark.min.js" integrity="sha512-mhbv5DqBMgrWL+32MmsDOt/OAvqr/cHimk6B8y/bx/xS88MVkYGPiVv2ixKVrkywF2qHplNRUvFsAHUdxZ3Krg==" crossorigin="anonymous"></script>
+      
+    
+
+    
+    
+
+    
+    
+    
+    
+
+    
+    
+      
+      
+      
+      
+      
+      
+      
+    
+
+    
+
+    
+    
+    
+    <script id="page-data" type="application/json">{"use_headroom":true}</script>
+
+    
+    
+      <script src="/js/wowchemy-headroom.c251366b4128fd5e6b046d4c97a62a51.js" type="module"></script>
+    
+    
+    
+    
+    
+    
+    
+      
+      
+    
+    
+    <script src="/en/js/wowchemy.min.5ea5615c970a7647d4b8bb92924ded10.js"></script>
+
+    
+    
+    
+    
+    
+    
+
+
+
+
+
+
+</body>
+</html>
