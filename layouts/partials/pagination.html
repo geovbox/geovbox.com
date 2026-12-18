@@ -1,0 +1,41 @@
+{{/* 覆盖 Wowchemy 的 pagination.html：在 « » 之间加入页码，可直接跳到任意页。
+     不超过 9 页时显示全部页码；更多时只显示首页、末页和当前页前后各 2 页，
+     其余用 … 省略（… 只会代替 2 页及以上，只隔 1 页时直接显示该页）。 */}}
+{{ $p := .Paginator }}
+{{ if gt $p.TotalPages 1 }}
+{{ $cur := $p.PageNumber }}
+{{ $total := $p.TotalPages }}
+<nav class="mt-1" aria-label="Pagination">
+  <ul class="pagination justify-content-center flex-wrap">
+    {{ if $p.HasPrev }}
+    <li class="page-item"><a class="page-link" href="{{ $p.Prev.URL }}" aria-label="Previous">&laquo;</a></li>
+    {{ else }}
+    <li class="page-item disabled"><span class="page-link">&laquo;</span></li>
+    {{ end }}
+
+    {{ $gap := false }}
+    {{ range $p.Pagers }}
+      {{ $n := .PageNumber }}
+      {{ $show := or (le $total 9) (eq $n 1) (eq $n $total) (and (ge $n (sub $cur 2)) (le $n (add $cur 2))) }}
+      {{ $show = or $show (and (eq $n 2) (eq $cur 5)) (and (eq $n (sub $total 1)) (eq $cur (sub $total 4))) }}
+      {{ if $show }}
+        {{ if eq $n $cur }}
+    <li class="page-item active" aria-current="page"><span class="page-link">{{ $n }}</span></li>
+        {{ else }}
+    <li class="page-item"><a class="page-link" href="{{ .URL }}">{{ $n }}</a></li>
+        {{ end }}
+        {{ $gap = false }}
+      {{ else if not $gap }}
+    <li class="page-item disabled"><span class="page-link">&hellip;</span></li>
+        {{ $gap = true }}
+      {{ end }}
+    {{ end }}
+
+    {{ if $p.HasNext }}
+    <li class="page-item"><a class="page-link" href="{{ $p.Next.URL }}" aria-label="Next">&raquo;</a></li>
+    {{ else }}
+    <li class="page-item disabled"><span class="page-link">&raquo;</span></li>
+    {{ end }}
+  </ul>
+</nav>
+{{ end }}

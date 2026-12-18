@@ -1,6 +1,6 @@
 # CLAUDE.md — geovbox.com
 
-构造模拟实验室 / ZDEM（VBOX）二维离散元软件官网 https://geovbox.com 的源码。纯内容型静态站，日常工作几乎都是**新增论文/新闻、更新视频列表、更新用户名单和个人简历**，很少改模板。软件手册是另一个站点 https://doc.geovbox.com （不在本仓库）。
+构造模拟实验室 / ZDEM（VBOX）二维离散元软件官网 https://geovbox.com 的源码。纯内容型静态站，日常工作几乎都是**新增论文/新闻、更新视频列表、更新用户名单和个人简历**，很少改模板。软件手册是另一个站点 https://doc.geovbox.com （不在本仓库，源码在 GitHub `geovbox/zdem_doc`，Sphinx 构建，推送 master 即自动部署）。
 
 ## 技术栈
 
@@ -40,6 +40,7 @@ content/
   blog/            新闻/论文介绍，57 篇左右，按 YYYY-MM-DD-名称 建目录
   about/<拼音名>/  人员页（index.md + 头像图片）；多数人只有头像，被 users.md 引用
 layouts/shortcodes/  自定义短代码：row.html、col.html（Bootstrap 栅格）、includecode.html
+layouts/partials/pagination.html  覆盖 Wowchemy 同名模板：列表页分页带页码
 assets/media/        站点 logo/icon（ZDEM_logo.png、icon.png）
 static/              CNAME、公众号二维码
 ```
