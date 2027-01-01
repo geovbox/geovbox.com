@@ -71,6 +71,7 @@ images:
 ## 专利和软件著作权
 
 - 发明专利
+	- [**李长圣**;包羡钧; 许德如; 汪伟; 吴珍云; 吴志春; 李增华; 毛可奕; 李泽宇. 基于三角剖分尺度自适应的离散元颗粒体系面积计算方法:202611814927.8[P].2026-12-15.](https://oversea.cnki.net/kcms2/article/abstract?v=H_zlvLmEniSix9_4ftUgE4_GaE150g-SnKyBD1L5bgo4_ihw8NTF55szrMqvBPsFhtn1bAMtE9SWjAJZrnhyp3mW0zRONYMIcomAlUGyhO_N9ltKBLmgiRbM9Nce2bgf6jeQ1rcS3xW6AasVX2jwa6hkY0YpOQZgNCz9Ce_FRDtnbEc36hUbYw==&uniplatform=OVERSEA&language=CHS) (公开)
 	- [**李长圣**;邹宗良;莫冰洋;张丹;吴珍云;夏菲;包羡钧;邓玥. 一种基于快速重叠判别算法的目标含石量土石混合体二维栅格图像高速制备方法:202610937885.0[P].2026-09-11.](https://oversea.cnki.net/kcms2/article/abstract?v=1RpLqATIpQzpwSJeVkA7ySpxteeA6n6WE8T1y6OAU6qrlAu0rSN_JVAPvTWSWrW3Jr2V9R2tqjYjJHnYSCujlpvf76Go9f_p8Pdi_IwQ2lAw7StJgnWDUHZ4tR4UMvJLb3fSYeE11HiHKyomvGI2DPYUPUmjn-0vWcf2gzeHMGRgGTMHPgxwNQ==&uniplatform=OVERSEA&language=CHS) (公开)
 	- [**李长圣**,任荣,管树巍,尹宏伟. 基于离散元的古隆起隆升过程模拟方法及装置:202110577434.8[P].2026-05-26.](https://oversea.cnki.net/kcms2/article/abstract?v=1RpLqATIpQz5zV9X8KXSf3Piee82yIhogcuLs9595u4QAdLc1dxx6H7c6CMFf4_lHVIPDXaTgAy5vy3prW22HtmmgjcrRc4NCS-6apgqAygi_dnrrY1ybGqOMeca7w3i4TRLiyT7w8FYxurkY06JmfioMeoLFCL1vfTwvsCoXSV0vdzlWBuxKA==&uniplatform=OVERSEA&language=CHS) (授权)
 	- [汪伟; 陈永权; **李长圣**; 张勇; 杨生超中国科学院南京地质古生物研究所,东华理工大学.一种基于离散元的褶皱冲断带构造-沉积协同变形的定量模拟方法、设备及储存介质:202511061684.0[P].2025-08-29.](https://oversea.cnki.net/kcms2/article/abstract?v=1RpLqATIpQy7R2z8T4LKis-J6mC06g0B2g5BHAX9fVhI_GpSHkl2x8m5IYd6i5D4SpdL-wL3XIHfkLc-v77F2RDUKN-9GEtKNrz5t0jBnq9BmbhQs79Av1dZHEEHGwu712pfthFFm3eTX9gmHz3r0E5PUaGw0WWll7AkRyIm3kSGI7SEGnLa-Q==&uniplatform=OVERSEA&language=CHS)(授权)
