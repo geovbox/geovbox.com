@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>shortening partitioning | ZDEM Official Website</title>
+    <link>https://geovbox.com/en/tag/shortening-partitioning/</link>
+      <atom:link href="https://geovbox.com/en/tag/shortening-partitioning/index.xml" rel="self" type="application/rss+xml" />
+    <description>shortening partitioning</description>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en</language><lastBuildDate>Mon, 09 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://geovbox.com/media/icon_hua235b20c26de23a006d4e436991121ab_912_512x512_fill_lanczos_center_3.png</url>
+      <title>shortening partitioning</title>
+      <link>https://geovbox.com/en/tag/shortening-partitioning/</link>
+    </image>
+    
+    <item>
+      <title>Inherited Fault Angle Control on Basin Inversion Structures in the East China Sea: Insights From Numerical Simulations (Tectonics)</title>
+      <link>https://geovbox.com/en/blog/20261109-tectonics-inherited-fault-dip/</link>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://geovbox.com/en/blog/20261109-tectonics-inherited-fault-dip/</guid>
+      <description>&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Paper:&lt;/strong&gt; &lt;a href=&#34;https://doi.org/10.1029/2025TC009335&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Zheng et al. (2026), Tectonics, 45, e2025TC009335&lt;/a&gt;&lt;br&gt;
+&lt;strong&gt;Software:&lt;/strong&gt; 2D discrete element software ZDEM.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;div id=&#34;refer-Zheng2026&#34;&gt;&lt;/div&gt;
+&lt;p&gt;&lt;strong&gt;Citation:&lt;/strong&gt; Zheng, J., Wu, Z., Tang, X., He, X., Liu, Y., Yan, J., &amp;amp; Miocic, J. M. (2026). Inherited fault angle control on basin inversion structures in the East China Sea: Insights from numerical simulations. &lt;em&gt;Tectonics, 45&lt;/em&gt;, e2025TC009335. &lt;a href=&#34;https://doi.org/10.1029/2025TC009335&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://doi.org/10.1029/2025TC009335&lt;/a&gt;&lt;/p&gt;
+&lt;h4 id=&#34;title&#34;&gt;Title&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Inherited Fault Angle Control on Basin Inversion Structures in the East China Sea: Insights From Numerical Simulations&lt;/strong&gt;&lt;/p&gt;
+&lt;h4 id=&#34;authors&#34;&gt;Authors&lt;/h4&gt;
+&lt;p&gt;Jinhang Zheng&lt;sup&gt;1,2&lt;/sup&gt;, Zhiping Wu&lt;sup&gt;1,2&lt;/sup&gt;, Xianjun Tang&lt;sup&gt;3&lt;/sup&gt;, Xinjian He&lt;sup&gt;3&lt;/sup&gt;, Yiming Liu&lt;sup&gt;1,2&lt;/sup&gt;, Jinliang Yan&lt;sup&gt;1,2&lt;/sup&gt;, and Johannes M. Miocic&lt;sup&gt;4&lt;/sup&gt;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;State Key Laboratory of Deep Oil and Gas, China University of Petroleum (East China), Qingdao, China.&lt;/li&gt;
+&lt;li&gt;School of Geosciences, China University of Petroleum (East China), Qingdao, China.&lt;/li&gt;
+&lt;li&gt;Shanghai Branch of CNOOC Ltd, Shanghai, China.&lt;/li&gt;
+&lt;li&gt;Energy and Sustainability Research Institute, University of Groningen, Groningen, The Netherlands.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h4 id=&#34;abstract&#34;&gt;Abstract&lt;/h4&gt;
+&lt;p&gt;Basin inversion involves the contractional reactivation of inherited extensional structures, and inherited fault dip is known to influence reactivation potential: during inversion, lower-angle inherited faults are generally more favorably oriented for reverse reactivation than steep normal faults. In the Xihu Sag of the East China Sea, the Jiaxing and Ningbo segments of the Central Anticline Structural Zone show contrasting inversion styles. The principal inherited faults beneath these segments differ in dip, we combine seismic-stratigraphic interpretation with two-dimensional discrete-element models to test whether inherited fault dip explains this difference. The experiments include one reference model and inherited faults dipping 30°, 45°, 60°, and 80°, each subjected to extension followed by equal-magnitude shortening. The models reproduce three inversion modes: the 30° and 45° faults undergo efficient reverse reactivation and accommodate most shortening by slip reversal along the inherited plane; the 60° fault produces a hybrid fault-fold system in which shortening is partitioned among partial reactivation, fold amplification, and breakthrough thrusting; and the 80° fault is only weakly reactivated as shortening is transferred into fold growth and a footwall shortcut thrust. The Jiaxing segment contains steeper inherited faults associated with tighter and higher-relief folds, whereas the Ningbo segment contains more moderately dipping faults associated with broader, lower-amplitude folds and more continuous inherited-fault reactivation. Together with the seismic observations, these results suggest that dip-dependent shortening partitioning explains the contrasting inversion styles of the Jiaxing and Ningbo segments and provides a framework for interpreting structural differences in inverted rift basins.&lt;/p&gt;
+&lt;h3 id=&#34;representative-figures&#34;&gt;Representative Figures&lt;/h3&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;figure  &gt;
+  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;&#34; srcset=&#34;
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure2_hu25d744f1b96eede93eb4b16e0082b6b6_2653693_d4dcff60fa8a0b0132dfffee2894c4e5.webp 400w,
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure2_hu25d744f1b96eede93eb4b16e0082b6b6_2653693_928fd0e591e06d84a1a70aaef53a9d27.webp 760w,
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure2_hu25d744f1b96eede93eb4b16e0082b6b6_2653693_1200x1200_fit_q75_h2_lanczos.webp 1200w&#34;
+               src=&#34;https://geovbox.com/en/blog/20261109-tectonics-inherited-fault-dip/Figure2_hu25d744f1b96eede93eb4b16e0082b6b6_2653693_d4dcff60fa8a0b0132dfffee2894c4e5.webp&#34;
+               width=&#34;900px&#34;
+               height=&#34;678&#34;
+               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;/div&gt;&lt;/figure&gt;
+&lt;h5&gt;Figure 2. (a, b) Plate-tectonic setting of East Asia. (c) Structural framework of the East China Sea Basin. (d) Two-way-traveltime (TWT) structure map of the interpreted T16 seismic horizon in the Xihu Sag, showing faults, structural zones, wells, seismic profiles AA′ and BB′, and the 3D seismic survey extent.&lt;/h5&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;figure  &gt;
+  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;&#34; srcset=&#34;
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure7_hu683c83af2870a72efe059142d78bdb42_13007838_28f225a1af518edacb7a44c16b401580.webp 400w,
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure7_hu683c83af2870a72efe059142d78bdb42_13007838_0c747c1bdd809862c15c62c4eea4f570.webp 760w,
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure7_hu683c83af2870a72efe059142d78bdb42_13007838_1200x1200_fit_q75_h2_lanczos.webp 1200w&#34;
+               src=&#34;https://geovbox.com/en/blog/20261109-tectonics-inherited-fault-dip/Figure7_hu683c83af2870a72efe059142d78bdb42_13007838_28f225a1af518edacb7a44c16b401580.webp&#34;
+               width=&#34;800px&#34;
+               height=&#34;760&#34;
+               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;/div&gt;&lt;/figure&gt;
+&lt;h5&gt;Figure 7. Representative interpreted seismic sections extracted from the 3D seismic volume. (a) Section AA′ across the Jiaxing segment of the Central Anticline Structural Zone. (b) Section BB′ across the Ningbo segment. Locations are shown in Figure 2d. Thicker black lines highlight the principal inherited faults used in the comparison; horizon labels and slip indicators follow the original interpretation.&lt;/h5&gt;
+&lt;p&gt;The models are 40 km wide and 10 km thick, each with about 150,000 particles, above a basal velocity discontinuity (VD). Each model is first extended by 8 km (from 40 to 48 km, 20%) and then shortened by 8 km (16.7%); syn-tectonic marker layers are added after 4 km and 8 km of extension.&lt;/p&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;figure  &gt;
+  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;&#34; srcset=&#34;
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure6_hu9c22f2e9e269ec1321955bcd5c190b2f_520979_a8d94fb0327e441c0533d6910b5962d5.webp 400w,
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure6_hu9c22f2e9e269ec1321955bcd5c190b2f_520979_042807b13614af488d01f68dba656642.webp 760w,
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure6_hu9c22f2e9e269ec1321955bcd5c190b2f_520979_1200x1200_fit_q75_h2_lanczos.webp 1200w&#34;
+               src=&#34;https://geovbox.com/en/blog/20261109-tectonics-inherited-fault-dip/Figure6_hu9c22f2e9e269ec1321955bcd5c190b2f_520979_a8d94fb0327e441c0533d6910b5962d5.webp&#34;
+               width=&#34;900px&#34;
+               height=&#34;455&#34;
+               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;/div&gt;&lt;/figure&gt;
+&lt;h5&gt;Figure 6. Initial configurations of the DEM models. (a) Reference model without an inherited fault. (b–e) Models with inherited weak zones dipping at 80°, 60°, 45°, and 30°, respectively. VD denotes the basal velocity discontinuity. (f) Reference differential stress–axial strain curves for different interparticle friction coefficients, adapted from Li (2019).&lt;/h5&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;figure  &gt;
+  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;&#34; srcset=&#34;
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure10_hu25d744f1b96eede93eb4b16e0082b6b6_2009244_f03188d36e0bf57a97bb09156979449e.webp 400w,
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure10_hu25d744f1b96eede93eb4b16e0082b6b6_2009244_83994863408458be12d0d35ab4403969.webp 760w,
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure10_hu25d744f1b96eede93eb4b16e0082b6b6_2009244_1200x1200_fit_q75_h2_lanczos.webp 1200w&#34;
+               src=&#34;https://geovbox.com/en/blog/20261109-tectonics-inherited-fault-dip/Figure10_hu25d744f1b96eede93eb4b16e0082b6b6_2009244_f03188d36e0bf57a97bb09156979449e.webp&#34;
+               width=&#34;1000px&#34;
+               height=&#34;611&#34;
+               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;/div&gt;&lt;/figure&gt;
+&lt;h5&gt;Figure 10. Distortional strain superimposed on the colored strata (column 1), two-dimensional volumetric strain (column 2), and maximum shear stress (column 3) for the 60° inherited-fault model at (a) 4 km and (b) 8 km of extension, followed by (c) 4 km and (d) 8 km of shortening. F1 is the inherited fault; F2–F6 formed during the experiment.&lt;/h5&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;figure  &gt;
+  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;&#34; srcset=&#34;
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure14_hu3f1fa6a5bb5a2c8ead77b4c2ee062054_298559_0d0aa7cdfd59ed63f6dd5c61bd91bf6f.webp 400w,
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure14_hu3f1fa6a5bb5a2c8ead77b4c2ee062054_298559_a18bdc60c76e2140f095eceb6cee7769.webp 760w,
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure14_hu3f1fa6a5bb5a2c8ead77b4c2ee062054_298559_1200x1200_fit_q75_h2_lanczos.webp 1200w&#34;
+               src=&#34;https://geovbox.com/en/blog/20261109-tectonics-inherited-fault-dip/Figure14_hu3f1fa6a5bb5a2c8ead77b4c2ee062054_298559_0d0aa7cdfd59ed63f6dd5c61bd91bf6f.webp&#34;
+               width=&#34;850px&#34;
+               height=&#34;576&#34;
+               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;/div&gt;&lt;/figure&gt;
+&lt;h5&gt;Figure 14. Displacement behavior of inherited faults during extension and inversion for different initial dip angles. Positive and negative displacement values denote net cumulative normal-sense and reverse-sense displacement, respectively.&lt;/h5&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Initial inherited fault dip&lt;/th&gt;
+&lt;th&gt;Main deformation pathway&lt;/th&gt;
+&lt;th&gt;Inversion response&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;30°–45°&lt;/td&gt;
+&lt;td&gt;Efficient reverse reactivation of the inherited fault&lt;/td&gt;
+&lt;td&gt;Most shortening is taken up by slip reversal on the old fault plane; broad folds; net displacement of F1 crosses zero&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;60°&lt;/td&gt;
+&lt;td&gt;Partial reactivation, fold amplification and new thrusting&lt;/td&gt;
+&lt;td&gt;Hybrid fault–fold system with a new breakthrough back-thrust&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;80°&lt;/td&gt;
+&lt;td&gt;Fold growth and new thrusts take up more shortening&lt;/td&gt;
+&lt;td&gt;Weak reactivation of the steep fault; footwall shortcut thrust&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;figure  &gt;
+  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;&#34; srcset=&#34;
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure15_hu25d744f1b96eede93eb4b16e0082b6b6_3425673_131f567e9071bd1f6bed893a1c0b1238.webp 400w,
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure15_hu25d744f1b96eede93eb4b16e0082b6b6_3425673_c679677c30c4127acea498c2ae991b52.webp 760w,
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure15_hu25d744f1b96eede93eb4b16e0082b6b6_3425673_1200x1200_fit_q75_h2_lanczos.webp 1200w&#34;
+               src=&#34;https://geovbox.com/en/blog/20261109-tectonics-inherited-fault-dip/Figure15_hu25d744f1b96eede93eb4b16e0082b6b6_3425673_131f567e9071bd1f6bed893a1c0b1238.webp&#34;
+               width=&#34;900px&#34;
+               height=&#34;760&#34;
+               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;/div&gt;&lt;/figure&gt;
+&lt;h5&gt;Figure 15. (a–d) Final extensional-stage geometries for inherited faults dipping at 30°, 45°, 60°, and 80°. (e–h) Corresponding final shortening-stage geometries. (i–k) Schematic synthesis of the high-angle, intermediate, and low-angle inversion regimes. Paired arrows indicate conceptual local directions of normal compression, σn, and shear traction, τ.&lt;/h5&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Natural structure&lt;/th&gt;
+&lt;th style=&#34;text-align:right&#34;&gt;Jiaxing segment&lt;/th&gt;
+&lt;th style=&#34;text-align:right&#34;&gt;Ningbo segment&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Dip of principal inherited fault&lt;/td&gt;
+&lt;td style=&#34;text-align:right&#34;&gt;~65.8°&lt;/td&gt;
+&lt;td style=&#34;text-align:right&#34;&gt;~48.2°&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Relative relief of T16 (km)&lt;/td&gt;
+&lt;td style=&#34;text-align:right&#34;&gt;~0.72&lt;/td&gt;
+&lt;td style=&#34;text-align:right&#34;&gt;~0.52&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Full width at half relief (km)&lt;/td&gt;
+&lt;td style=&#34;text-align:right&#34;&gt;~1.91&lt;/td&gt;
+&lt;td style=&#34;text-align:right&#34;&gt;~4.13&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Relief / width ratio&lt;/td&gt;
+&lt;td style=&#34;text-align:right&#34;&gt;0.375&lt;/td&gt;
+&lt;td style=&#34;text-align:right&#34;&gt;0.126&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Compared model&lt;/td&gt;
+&lt;td style=&#34;text-align:right&#34;&gt;60° model&lt;/td&gt;
+&lt;td style=&#34;text-align:right&#34;&gt;45° model&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Relief / width ratio in the model&lt;/td&gt;
+&lt;td style=&#34;text-align:right&#34;&gt;~0.283&lt;/td&gt;
+&lt;td style=&#34;text-align:right&#34;&gt;~0.084&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;figure  &gt;
+  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;&#34; srcset=&#34;
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure16_hu25d744f1b96eede93eb4b16e0082b6b6_2016687_9df8b30abbb16ac0975e5e00bde8514b.webp 400w,
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure16_hu25d744f1b96eede93eb4b16e0082b6b6_2016687_b8274a54d449b1f9fa8c696da67536a3.webp 760w,
+               /en/blog/20261109-tectonics-inherited-fault-dip/Figure16_hu25d744f1b96eede93eb4b16e0082b6b6_2016687_1200x1200_fit_q75_h2_lanczos.webp 1200w&#34;
+               src=&#34;https://geovbox.com/en/blog/20261109-tectonics-inherited-fault-dip/Figure16_hu25d744f1b96eede93eb4b16e0082b6b6_2016687_9df8b30abbb16ac0975e5e00bde8514b.webp&#34;
+               width=&#34;1000px&#34;
+               height=&#34;760&#34;
+               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;/div&gt;&lt;/figure&gt;
+&lt;h5&gt;Figure 16. Comparison of locally depth-converted seismic interpretations and two-dimensional DEM results. (a) Jiaxing interpretation from the local window in Figure 7a. (b) Final shortening-stage configuration of the 60° model. (c) Ningbo interpretation from the local window in Figure 7b. (d) Final shortening-stage configuration of the 45° model.&lt;/h5&gt;
+&lt;h3 id=&#34;conclusions&#34;&gt;Conclusions&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Inherited fault dip controls how shortening is partitioned during inversion.&lt;/strong&gt; In the 2D DEM models, the 30° and 45° faults accommodate reverse slip efficiently; the 60° model combines partial reactivation, fold amplification and new thrusting; the 80° model transfers more shortening into folding and a footwall shortcut thrust.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Displacement histories distinguish partial reverse reactivation from net inversion.&lt;/strong&gt; A decrease in cumulative normal displacement shows that reverse slip is cancelling earlier extension; only when the cumulative displacement crosses zero has the fault become net reverse.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The seismic examples and the models show consistent geometric and kinematic differences.&lt;/strong&gt; The ~65.8° inherited fault of the Jiaxing segment is associated with tight, high-relief folds and more prominent reverse faults, whereas the ~48.2° fault of the Ningbo segment is associated with broad folds and more continuous reactivation; the relief/width ratios of the T16 horizon and of the models support this comparison.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The study provides a mechanical framework for differential inversion structures&lt;/strong&gt;, useful for structural interpretation of inverted basins and geometric analysis of fault-controlled traps.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id=&#34;acknowledgments&#34;&gt;Acknowledgments&lt;/h3&gt;
+&lt;p&gt;The ZDEM software was used for the discrete element simulations. The authors thank Julia Morgan (Rice University) for the RICEBAL v5.4 code and post-processing scripts, ChangSheng Li for advice on the numerical simulations, and CNOOC for seismic and well data. This study was supported by the National Natural Science Foundation of China (42302155, 42572170) and the National Science and Technology Major Project (2025ZD1402802).&lt;/p&gt;
+&lt;h3 id=&#34;data-availability&#34;&gt;Data Availability&lt;/h3&gt;
+&lt;p&gt;The ZDEM website listed in the paper&amp;rsquo;s data availability statement is &lt;a href=&#34;http://geovbox.com/en/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;http://geovbox.com/en/&lt;/a&gt;, which provides manuals, tutorials, examples and references for VBOX 2.1. The seismic, well and structural map data were provided by the Shanghai Branch of CNOOC Ltd and cannot be made public.&lt;/p&gt;
+&lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
+&lt;p&gt;Please refer to the full list of references in: Zheng, J., Wu, Z., Tang, X., He, X., Liu, Y., Yan, J., &amp;amp; Miocic, J. M. (2026). Inherited fault angle control on basin inversion structures in the East China Sea: Insights from numerical simulations. &lt;em&gt;Tectonics, 45&lt;/em&gt;, e2025TC009335. &lt;a href=&#34;https://doi.org/10.1029/2025TC009335&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://doi.org/10.1029/2025TC009335&lt;/a&gt;&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>
